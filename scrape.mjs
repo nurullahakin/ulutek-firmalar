@@ -20,12 +20,20 @@ const NAMED = {
 
 /** @param {string} s */
 function decode(s) {
-    return s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
-        if (e[0] === "#") {
-            return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
+    // The site sometimes escapes twice and then title-cases: "D&amp;Amp;Ss" is "D&S". Decode until stable.
+    for (let i = 0; i < 3; i++) {
+        const next = s.replace(/&(#x[0-9a-f]+|#\d+|[a-z]+);/gi, (m, e) => {
+            if (e[0] === "#") {
+                return String.fromCodePoint(e[1] === "x" || e[1] === "X" ? parseInt(e.slice(2), 16) : parseInt(e.slice(1), 10));
+            }
+            return NAMED[e] ?? NAMED[e.toLowerCase()] ?? m;
+        });
+        if (next === s) {
+            break;
         }
-        return NAMED[e] ?? m;
-    });
+        s = next;
+    }
+    return s;
 }
 
 /** HTML fragment -> plain text with paragraphs separated by blank lines. @param {string} html */

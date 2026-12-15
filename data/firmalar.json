@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T08:27:16.578Z",
+  "scrapedAt": "2026-12-15T10:39:01.036Z",
   "source": "https://ulutekpartnerim.com/firmalar",
   "companies": [
     {
@@ -320,8 +320,7 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked",
-      "siteDescription": "Pazaryeri, ecommerce, ERP, depo, kargo ve e-belge sistemlerini işletmenize özel entegrasyonlarla bağlayan Bursa merkezli yazılım şirketi."
+      "frame": "unreachable"
     },
     {
       "slug": "b16-muhendislik",
@@ -601,7 +600,7 @@
     },
     {
       "slug": "dampss-software",
-      "name": "D&Amp;Ss Software",
+      "name": "D&Ss Software",
       "logo": "https://ulutekpartnerim.com/UlutekFiles/2025/8/erhan_sengel_logo_8b358d584ef3439da27063e77764685e.jpg",
       "phone": "5323252021",
       "about": "Dad & Son Software, günümüzün ve geleceğin teknolojilerini yakından takip ederek, bilimsel birikimi yüksek, tecrübeli ekibi ile sanayinin ve kurumların ihtiyaç duyduğu teknik ve bilimsel desteği vermek amacı ile kurulmuştur.\n\nMisyonumuz:\nMisyonumuz, bilişim sektöründe elde ettiğimiz tecrübe ile müşterilerin ihtiyacı olan çözümleri, yenilikçi bakış açısı ile şekillendirerek şeffaf şekilde hizmet vermektir. Şu ilkeleri göz önünde bulundurarak misyonumuzu başaracağız:\nMüşteri’nin memnuniyeti en önemli iş hedefimizdir.\nİş yaptığımız tüm ülkelerin yasaları dahilinde en yüksek etik, iş ahlakı standartlarını koruyacağız ve her zaman faaliyet göstereceğiz.\nEn yüksek profesyonellik ve teknik yeterlilik standartlarını sunmak.\n\nVizyonumuz:\nMüşteri memnuniyeti önceliğinde sektörüne has süreçlerin analiz, tasarım, teknoloji ve izolasyon çözümleri ile şirketlerin hayatlarını kolaylaştıran partner olmak. Ayrıca firmaların dijital dünyaya açılan kapısı olmayı ve geleneksel yöntemlerden ziyade modern yöntemler ile bu yeni dünyada nasıl var olmaları ve ayakta kalmaları gerektiğini anlatarak yol göstermeyi vizyon edindik.\nDeğişen ve gelişen iş dünyasında üretkenliği, kaliteyi, özgün fikirleri, yaratıcı tasarımları ön planda tutarak, müşterilerimiz ile uzun vadeli bir iş birliği içerisinde çalışmak, güçlü imajlar ve markalar yaratarak kalıcılık sağlamaktır.",
