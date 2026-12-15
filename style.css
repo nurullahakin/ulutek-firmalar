@@ -83,6 +83,35 @@ button {
     padding: 36px 0 20px;
 }
 
+.top-row {
+    display: flex;
+    align-items: flex-start;
+    justify-content: space-between;
+    gap: 16px;
+}
+
+.repo {
+    display: grid;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    margin-right: -10px;
+    border-radius: 10px;
+    color: var(--muted);
+}
+
+.repo:hover {
+    color: var(--text);
+    background: var(--surface);
+}
+
+.repo svg {
+    width: 24px;
+    height: 24px;
+    fill: currentColor;
+    stroke: none;
+}
+
 .top h1 {
     margin: 0;
     font-size: 28px;
