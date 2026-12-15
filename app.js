@@ -12,6 +12,7 @@ const GAPS = {
     noLogo: ["Logosuz", (c) => !c.logo],
     siteLogo: ["Logo siteden", (c) => Boolean(c.logoFromSite)],
     noWebsite: ["Web sitesi yok", (c) => !c.website],
+    siteDown: ["Site erişilemiyor", (c) => c.frame === "unreachable" || c.frame === "error"],
     noAbout: ["Açıklama yok", (c) => !c.about],
     noPhone: ["Telefon yok", (c) => !c.phone],
 };
