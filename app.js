@@ -279,11 +279,12 @@ dlg.addEventListener("click", (e) => {
         dlg.close();
     }
 });
-// Tooltips on icon buttons in the detail popup; inside the dialog so they show above it
-delegate($("detail"), {
-    target: ".web-search",
-    content: (el) => el.getAttribute("aria-label") ?? "",
-    appendTo: () => dlg,
+// Tooltips for icon-only links and buttons: their label, or data-tip when it says more.
+// Inside the dialog they attach to it so they show above it.
+delegate(document.body, {
+    target: "a[aria-label], button[aria-label]",
+    content: (el) => /** @type {HTMLElement} */ (el).dataset.tip ?? el.getAttribute("aria-label") ?? "",
+    appendTo: (el) => el.closest("dialog") ?? document.body,
     delay: [600, 0], // only when the cursor rests on it, not when passing over
     theme: "app",
     touch: false,
@@ -490,6 +491,7 @@ function isDark() {
 function renderThemeButton() {
     themeBtn.innerHTML = isDark() ? ICONS.sun : ICONS.moon;
     themeBtn.setAttribute("aria-label", isDark() ? "Açık tema" : "Koyu tema");
+    /** @type {any} */ (themeBtn)._tippy?.setContent(themeBtn.getAttribute("aria-label"));
 }
 
 themeBtn.addEventListener("click", () => {
