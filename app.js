@@ -342,17 +342,23 @@ function startOpen(card, c) {
     openTimer = setTimeout(() => showPreview(card, c), PREVIEW_WAIT + PREVIEW_COUNTDOWN);
 }
 
-function hidePreview() {
-    cancelOpen();
+/** Closes the open preview; a countdown on another card carries on. */
+function closePreview() {
     clearTimeout(closeTimer);
     previewCard = null;
     preview.hidden = true;
     preview.querySelector(".preview-body")?.replaceChildren();
 }
 
+/** Closes the preview and cancels any countdown (click, Esc, leaving the window). */
+function hidePreview() {
+    cancelOpen();
+    closePreview();
+}
+
 function scheduleClose() {
     clearTimeout(closeTimer);
-    closeTimer = setTimeout(hidePreview, PREVIEW_CLOSE_DELAY);
+    closeTimer = setTimeout(closePreview, PREVIEW_CLOSE_DELAY);
 }
 
 /** @param {Element} card @param {Company} c */
