@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T08:22:36.321Z",
+  "scrapedAt": "2026-12-15T08:27:16.578Z",
   "source": "https://ulutekpartnerim.com/firmalar",
   "companies": [
     {
@@ -13,7 +13,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Bursa ULUTEK'te yapay zekâ ile sinyal, görüntü ve video işleme üzerine Ar-Ge yapıyoruz. TEYDEB, KOSGEB, Horizon ve Erasmus+ projelerine destek veriyoruz."
     },
     {
       "slug": "3m-havacilik",
@@ -27,7 +28,8 @@
       "types": [
         "Kuluçka"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Gökyüzüne Açılan Yolda Yanınızdayız... Havacılığın her aşamasında; emniyet, kalite ve mevzuata tam uyum ilkeleriyle hareket ediyoruz. Deneyimli mühendis"
     },
     {
       "slug": "act-otomotiv",
@@ -53,7 +55,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "A.I.T., tekstil dijital baskı sektöründe lider konumunu süblimasyon baskı makineleri ve sarf malzeme desteği ile güçlendiriyor."
     },
     {
       "slug": "ableup-bilisim-ve-teknoloji-ltd-sti",
@@ -95,7 +98,8 @@
       "types": [
         "Kuluçka"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "AGNOBİL, Bursa ULUTEK Teknopark'ta yer alan yazılım şirketi: savunma sanayiinde İHA'lar için yazılım ve elektronik (Agno Horizon), orta ve büyük işletmelere kurumsal yazılım projeleri."
     },
     {
       "slug": "akista-yazilim-limited-sirketi",
@@ -133,7 +137,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "ALFA Robotik - Otonom Robot Teknolojileri ve Endüstriyel Temizlik Çözümleri"
     },
     {
       "slug": "alpmac-takim-tezgahlari-makine-san-ve-tic-as",
@@ -146,7 +151,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Abkant pres-Giyotin makas-Hybrid elektrik-Hidrolik mekanik caka-Lazer plazma-pres-Sac işleme-çelik-ermak-ermaksan-durma-durmazlar-baykal-trumpf-bystronic-amada."
     },
     {
       "slug": "analitik-yazilim-donanim-bilisim-hizmetleri-sanve-ticltdsti",
@@ -162,7 +168,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "2007'den bu yana kamu kurumları, belediyeler ve vakıflar için burs yönetim, okul ve yurt otomasyonu, dijital arşiv ve yapı ruhsatı (EPKAS) yazılımları geliştiriyoruz."
     },
     {
       "slug": "apra",
@@ -190,7 +197,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Bursa'daki tek CANIAS ERP iş ortağı Arden Bilgi Teknolojileri; ERP danışmanlığı, özel yazılım geliştirme, entegrasyon ve IoT çözümleri sunar."
     },
     {
       "slug": "ardimer",
@@ -231,7 +239,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Glasbit, kurumsal şirketlerin operasyonlarını dijitalleştiren özel iş uygulamaları, web ve mobil platformlar, yapay zeka destekli süreçler ve entegrasyon altyapıları geliştirir."
     },
     {
       "slug": "aslah-yapay-zeka",
@@ -257,7 +266,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Astramio ile dijital dünyadaki tüm varlığınızı tek elden yöneterek hayatınıza artı katın!"
     },
     {
       "slug": "aura-surdurulebilir-kimya-egitim-danismanlik-analiz-arge-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
@@ -293,7 +303,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Endüstriyel Tasarım, Class-A Yüzey Modelleme, Ürün Geliştirme, Trim Parça Tasarımı, Tersine Mühendislik, Hızlı Prototip ve Mühendislik Hizmetleri veriyoruz."
     },
     {
       "slug": "ayen-yazilim-ve-bilgi-sistemleri",
@@ -309,7 +320,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Pazaryeri, ecommerce, ERP, depo, kargo ve e-belge sistemlerini işletmenize özel entegrasyonlarla bağlayan Bursa merkezli yazılım şirketi."
     },
     {
       "slug": "b16-muhendislik",
@@ -334,7 +346,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "4K dokunmatik, 75+ oyun, patentli hayalet ekran. Kafe, otel ve AVM'ler için işletmene gelir kazandıran dijital oyun masası. Yerli & milli üretim."
     },
     {
       "slug": "belsis",
@@ -417,7 +430,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Eğitim ve asistan robotlarımızı, Tomyris insansı robot projemizi ve Fiziksel AI yaklaşımımızı keşfedin. Robotik ve yapay zekâ için birlikte üretelim."
     },
     {
       "slug": "biteg-yazilim-ve-danismanlik-ltdsti",
@@ -430,7 +444,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "BİTEG Bilişim Teknolojileri Grubu olarak bilişim teknolojileri alanında ki tecrübe ve hizmetlerimizi sizlere sunuyoruz."
     },
     {
       "slug": "bizpark-bilisim-sanayi-ve-ticaret-limited-sirketi",
@@ -444,7 +459,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Microsoft Dynamics 365 CRM ile müşteri ilişkileri yönetimi"
     },
     {
       "slug": "blf-optik",
@@ -460,7 +476,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "BLF Optik Teknoloji San. A.Ş., short BLF, was founded in 2015 and specializes in the manufacture of high-quality optics and optical components. Our company is located in the Technology Park of Uludağ University in Bursa, Turkey."
     },
     {
       "slug": "bloomera-teknoloji",
@@ -473,7 +490,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Veriyi karara dönüştüren akıllı tarım sistemleri. Don koruma başta olmak üzere akıllı sensör ve otomasyon çözümleri."
     },
     {
       "slug": "boryum-nano-teknoloji",
@@ -512,7 +530,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Arıcılık Malzemeleri Bal Süzme Isıtma Dolum Makineleri Sır Alma Makinaları Polen Toplama Temizleme Kurutma Balmumu işleme Körük Yemlik Kıyafetler Kovan arı sütü"
     },
     {
       "slug": "cmd-market",
@@ -525,7 +544,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Dijital Pazarlama Google Reklam hizmetlerimizi inceleyin. Cmd Market dijital dünyada yerinizi almanız için Web Tasarım ve Dijital Pazarlama başlıklarında hizmet verir."
     },
     {
       "slug": "codebefore-bilisim",
@@ -539,7 +559,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "CodeBefore builds reliable software and intelligent systems. Web, mobile, cloud and AI-driven solutions with modern engineering practices. Based in ULUTEK Technology Park, Turkey."
     },
     {
       "slug": "codexper-teknoloji-as",
@@ -553,7 +574,8 @@
       "types": [
         "Kuluçka"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "KodÖzel, işletmeniz için uçtan uca yenilikçi dijital çözümler sunan profesyonel bir teknoloji şirketidir."
     },
     {
       "slug": "coslat-siber-guvenlik",
@@ -602,7 +624,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "DAIICHI is a global Tier-1 automotive electronics supplier developing digital cockpit, infotainment, body electronics, camera and connected mobility solutions."
     },
     {
       "slug": "daka-muhendislik-015751425",
@@ -615,7 +638,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "DAKA Teknoloji ile mühendislik çözümleri, özel makineler ve görüntü işleme sistemleri. Yenilikçi çözümlerle işinizi büyütün."
     },
     {
       "slug": "danisman-bilgisayar-ltdsti",
@@ -643,7 +667,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "DataCalyx Yazılım Teknolojileri. Sağlık, iş operasyonları ve uzmanlık gerektiren alanlar için yazılım ve yapay zekâ ürünleri. Projelerimizi keşfedin."
     },
     {
       "slug": "dc-nextgen",
@@ -656,7 +681,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Yapay zekâyı işe alın. Dijital yaka, görevi, yetkisi ve onay sınırı yazılı bir yapay zekâ çalışanıdır: bir uzmanın yanında asistan olur ya da işi baştan sona üstlenir. Bir işle, bugünkü durumu ölçerek başlar."
     },
     {
       "slug": "deka-arge-danismanlik-hizmetleri-santicltdsti",
@@ -681,7 +707,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Tüm endüstriyel sorunlarınız, özel makine imalatı, mekanizma, robotik, otomasyon çözümleri için doğru adres Delfa Mühendislik"
     },
     {
       "slug": "demirel-robotik",
@@ -709,7 +736,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Empower your brand with D·engage. Unify customer data, automate personalised journeys, and engage audiences via Email, SMS, Push, and WhatsApp in real-time."
     },
     {
       "slug": "devin-akademi",
@@ -812,7 +840,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "DTA Mühendislik: Titreşim/şok ve iklimlendirme testleri, NVH & akustik, veri toplama, kalibrasyon, Siemens Simcenter tabanlı CAE simülasyon çözümleri ve anahtar teslim test hizmetleri."
     },
     {
       "slug": "duygu-dostu-emotion-coaching",
@@ -859,7 +888,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Siyah Alman Kurdu yavrunla yaşa, ilgilen, oyna ve birlikte büyüyün. Geliştirme aşamasındaki casual pet oyunu."
     },
     {
       "slug": "egt-kontrol",
@@ -872,7 +902,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Event Gates Safety AI helps industrial sites prevent accidents with AI-powered safety solutions. Discover our technology for safer cranes and workplaces."
     },
     {
       "slug": "element-bilgisayar",
@@ -942,7 +973,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Emartek Mühendislik, KOBİ'lere dijital dönüşüm, KOSGEB destekleri, hibe danışmanlığı ve proje geliştirme hizmetleri sunmaktadır. Başarılı referanslarımızla yanınızdayız."
     },
     {
       "slug": "emayer-makine",
@@ -966,7 +998,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "EMEA Technology, Türkiye Dijitalizasyonda öncü bir kuruluş olmakla birlikte, EMEA Technology - Codesys, Inovance, Osai, Nidec, Schneider, KEBA, Wago, Siemens, Abb, Festo, Omron ve Türkiye resmi partnerliği yapmaktadır."
     },
     {
       "slug": "emediquality-telesaglik",
@@ -979,7 +1012,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Radyologlar için yapay zeka destekli, hızlı ve doğru raporlama platformu. Sesli dikte, akıllı şablonlar, KVKK · HL7 · HIPAA uyumlu."
     },
     {
       "slug": "emisyo",
@@ -992,7 +1026,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "SKDM/CBAM, TR-ETS ve Kapsam 1-2-3 karbon hesaplama, mevzuat uyum takibi ve kurumsal raporlama. Sanayi ve ihracatçılar için karbon yönetim platformu."
     },
     {
       "slug": "emobino-muhendislik",
@@ -1005,7 +1040,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "eMOBINO is an engineering and advisory company for electric vehicles, batteries and energy storage, from strategy and due diligence to design and production."
     },
     {
       "slug": "envora-ar-ge-muhendislik-as",
@@ -1029,7 +1065,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Everphase Technology Systems — verification-first control infrastructure for advanced AI systems, autonomous execution, energy-compute entitlement and evidence-bound technical operations."
     },
     {
       "slug": "face-muhendislik-ltdsti",
@@ -1055,7 +1092,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "FCB ARGE - Arge Ve Danışmanlık Hizmetleri info@fcb-arge.com Tel./ Faks: +90 (224) 280 84 62"
     },
     {
       "slug": "fcm-mobility-elektronik-as",
@@ -1068,7 +1106,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "The future of the electric cars."
     },
     {
       "slug": "ferkan-yedek-parca",
@@ -1107,7 +1146,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Elektrik dağıtımı için saha ve şebeke platformu SevkAI, yapay zekâ ile sayaç okuma; inşaat mühendisleri için yığma, iskele ve proje bedeli yazılımları."
     },
     {
       "slug": "fladriw-bilisim",
@@ -1133,7 +1173,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Engineering-led contract manufacturing for European OEMs: control panels, cable harnesses, electromechanical assemblies and complete box-build units from Bursa."
     },
     {
       "slug": "ganime-ada-koruyucu",
@@ -1146,7 +1187,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Create your courses, organize live classes, and sell with 0% commission on Heoxa's AI-powered online education platform. Zoom, Teams integration, AI chatbot, secure payment infrastructure."
     },
     {
       "slug": "gk-cevre-cozumleri",
@@ -1181,7 +1223,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Tarımsal veri analizi, yapay zeka ve görüntü işleme faaliyetleri ile tarımsal hastalık ve zararlılar ile mücadele de en başaralı sonuçları veren erken uyarı sistemine sahiptir."
     },
     {
       "slug": "gozde-arge",
@@ -1204,7 +1247,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Kargo, Fatura, POS ve Stok Entegratör ile e-ticaretin görünmeyen altyapısını kuruyoruz. WordPress, WooCommerce ve Shopify için entegrasyon yazılımları."
     },
     {
       "slug": "guncel-arge",
@@ -1266,7 +1310,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Bursa merkezli Hidrometa, hidrolik sistemler, endüstriyel otomasyon çözümleri ve servo hibrit pres sistemleri alanında yüksek kaliteli ürün ve mühendislik"
     },
     {
       "slug": "hipotenus-elektronik-ticaret-ve-yazilim-teknolojileri-as",
@@ -1280,7 +1325,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Hipotenüs Elektronik Ticaret ve Yazılım Teknolojileri A.Ş."
     },
     {
       "slug": "hisartech-yazilim",
@@ -1303,7 +1349,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "I.G Yazılım, 2008'den beri Uludağ Üniversitesi Teknokent'te (ULUTEK) tekstil ve makine işletmeleri için I-TEX ERP, saha otomasyonu, üretim planlama ve RFID takip sistemleri geliştirir."
     },
     {
       "slug": "icarbon-kimya-arge-muhendislik-sanayi-ve-ticaret-limited-sirketi",
@@ -1316,7 +1363,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "ICARBON is a high-tech R&D company that transforms waste plastics and polymers into sustainable solutions. We lead the circular economy."
     },
     {
       "slug": "infinityq",
@@ -1329,7 +1377,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "InfinityQ AI, kurumlara özel yapay zeka, AI otomasyon ve workflow çözümleri sunar. KVKK uyumlu güvenli altyapıyla iş süreçlerinizi hızlandırın."
     },
     {
       "slug": "intex-cosulting",
@@ -1342,7 +1391,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "#succextiles intex, tekstil üretiminin dijital dönüşümünü sağlıyor. intex, tekstil üretiminin dijital dönüşümünü sağlıyor. Makinelerin denetlenmesinden standart-fiili maliyet hesaplanmasına kadar tüm tekstil süreçleri için kurumsal kaynak planlaması (ERP) ve üretim yürütme sistemi (MES) çözümleri sunuyoruz. Tekstil…"
     },
     {
       "slug": "iplus",
@@ -1389,7 +1439,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "2010 yılından beri en iyilerle çalışan, her saniye bir öncekinden daha iyisini yapan, ulaşmak ve teslim etmek için gece gündüz fark eden bir teknoloji şirketi."
     },
     {
       "slug": "ibrahim-hakan-dedeoglu-qualitysoft-yazilim-150336159",
@@ -1462,7 +1513,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Teşvik, yatırım, ihracat ve kurumsal gelişim alanlarında işletmenize değer katan profesyonel danışmanlık çözümleri KLN’de."
     },
     {
       "slug": "kbt-bilisim",
@@ -1522,7 +1574,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Kolay Sipariş ile e-ticaret sitenizi 1 iş gününde açın. Sınırsız ürün, pazaryeri, sanal POS ve kargo entegrasyonları, ücretsiz eğitim ve birebir destek."
     },
     {
       "slug": "kolektif360",
@@ -1535,7 +1588,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Kolektif360; 20 yılı aşkın saha ve eğitim tasarımı deneyimine sahip eğitmen ve danışmanlarla liderlik, iç eğitmenlik, dijital dönüşüm yetkinliği ve kurumsal akademi programlarını iş sonucuna odaklı tasarlar."
     },
     {
       "slug": "kozakod",
@@ -1618,7 +1672,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Akıllı Tahrik ve Motor Sistemleri Elektrikli motor sistemleri, BLDC motor tasarımları, motor sürücüleri ve regeneratif frenleme gibi alanlarda yüksek verimli ve sessiz çalışan özel çözümler sunuyoruz. Enerji Depolama ve Güç Elektroniği Gelişmiş batarya paketleri, BMS çözümleri ve enerji yönetimi sistemleriyle güvenli,…"
     },
     {
       "slug": "mcc-tech",
@@ -1647,7 +1702,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "MCT Mekatronik Kontrol Teknolojileri A.Ş. Hareket Kontrolümüz Altında! Ürünlerimiz Yüksek Performanslı Hareket Kontrol ÇözümleriSavunma, havacılık, otomotiv ve"
     },
     {
       "slug": "mehmet-isik",
@@ -1670,7 +1726,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Create dynamic QR codes, NFC business cards, and QR menus in minutes. Track scans in real time and connect physical items to smart digital pages with MEO."
     },
     {
       "slug": "merga-yazilim",
@@ -1696,7 +1753,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Metatek Yazılımın Sektörünüze Özel Erp çözümleri ile tanışın"
     },
     {
       "slug": "mexus",
@@ -1709,7 +1767,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Trusted partner in precision engineering At Mexus Group, we are more than just an engineering company We are the trusted partner in transforming the manufacturing landscape. Guided by our core values of competence, accuracy and precision, we provide engineering solutions that empower businesses to achieve their…"
     },
     {
       "slug": "millsaps",
@@ -1722,7 +1781,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Emre Öz’ün mekatronik, endüstriyel otomasyon, gömülü yazılım, IoT ve web/mobil uygulama projeleri. Portföyünü, deneyimlerini ve yazılım rehberlerini keşfedin."
     },
     {
       "slug": "mk-research",
@@ -1760,7 +1820,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Mobilteg: 2002'den beri Logo, Mikro ve Netsis ile %100 entegre Saha Satış Programı (Mobilteg Saha), Barkodlu Depo Programı ve WMS Sistemi (Depologi), Plasiyer Sipariş, Araçta e-Fatura, B2B ve Android El Terminali yazılımları."
     },
     {
       "slug": "modulo-enerji",
@@ -1773,7 +1834,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Modulo Energy helps wind farm operators monitor production, detect underperformance, and predict maintenance needs before they affect generation."
     },
     {
       "slug": "monitor-digital-bilgisayar-ve-egitimi-elektronik-sanve-ticltdsti",
@@ -1800,7 +1862,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Otomotiv ve imalat sanayisi için kalıp tasarımı, aparat ve fikstür tasarımı, üretim ve proje takip hizmetleri."
     },
     {
       "slug": "mygene",
@@ -1906,7 +1969,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Vücudu Destekleyen Giyilebilir Teknolojiler"
     },
     {
       "slug": "odulus",
@@ -1929,7 +1993,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "OPTAM Teknoloji, OptamLab'i geliştiriyor: deney tasarımı, vekil modelleme, çok amaçlı optimizasyon ve çok kriterli karar analizi tek doğrulanabilir iş akışında. ULUTEK Teknopark, Bursa."
     },
     {
       "slug": "optimore-arge",
@@ -1942,7 +2007,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Optimore: sonlu elemanlar analizi, metamodelleme, güvenilirlik mühendisliği, tasarım optimizasyonu ve mühendislik yazılımları."
     },
     {
       "slug": "origintec-makina-ve-bilisim-teknolojileri-sanayi-ve-ticaret-limited-sirketi",
@@ -1971,7 +2037,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Orjin Yazılım, bulut tabanlı yazılım çözümleri sunar: ERP, filo yönetimi (ATS PRO), bakım yönetimi (PBT PRO) ve İş makineleri yönetimi (O-MEGA) mobil entegrasyonla işlerinizi dijitalleştirin."
     },
     {
       "slug": "orynera-bilisim",
@@ -1984,7 +2051,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "ORYNERA: EGaaS, European Growth as a Service, and EUFIS, the EU Funding Intelligence Suite. Better decisions for institutions in Europe. Bursa, Türkiye."
     },
     {
       "slug": "oso-game-lab",
@@ -2007,7 +2075,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "OXODES üretim için kamera ve optik takip sistemleri geliştirir: OXO dijital poka-yoke, OXO-DETECT yapay zekâlı kamera denetimi, MOXO taşınabilir optik CMM."
     },
     {
       "slug": "oymak-group",
@@ -2082,7 +2151,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Dinamik ekibi ile birlikte Bursa ve Bölgesinin ilk ve tek, Anadolu bölgesinin en eski, yetkin Microsoft Dynamics ERP çözüm ortağıdır."
     },
     {
       "slug": "performans-iletisim-ve-tek-hiz-ltd-sti",
@@ -2096,7 +2166,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Performans bilişim sektöründe bilgi teknolojileri alanına giren tüm donanım, yazılım ve iletişim hizmetleri yanında; profesyonel web tasarımı, web yayınlama, elektronik posta hizmetleri ve anahtar çözüm tanıtım hizmetleri sunmaktadır."
     },
     {
       "slug": "perla-fruit",
@@ -2165,7 +2236,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "We carry on engineering facilities for major OEM and suppliers with consolidated know-how about sheet metal forming simulations, process and die design."
     },
     {
       "slug": "prof-dr-ak-arge",
@@ -2188,7 +2260,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Puki ile BGYS (ISO 27001), KVYS (KVKK & ISO 27701), İSYS (ISO 22301) ve YZYS (ISO 42001) yönetim sistemlerinizi tek platformda yönetin. Küçük işletmeler için bulut GRC."
     },
     {
       "slug": "readx-bilgi-teknolojileri",
@@ -2202,7 +2275,8 @@
       "types": [
         "Kuluçka"
       ],
-      "frame": "unreachable"
+      "frame": "ok",
+      "siteDescription": "PDKS, bordro, puantaj, izin, performans, eğitim ve işe alım tek sistemde. SGK ve muhtasar beyanname entegre, Bursa merkezli bulut İK yazılımı."
     },
     {
       "slug": "rede-arge-sanayi-ticaret-anonim-sirketi",
@@ -2231,7 +2305,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "We develop mobile applications, and allow you to interact with your customers more easily than ever. Lean Solutions For Your Company."
     },
     {
       "slug": "repg-enerji-sistemleri",
@@ -2247,7 +2322,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "RePG Doğadan İlham Alan %100 Yeni Nesil “Yenilenebilir Enerji Teknolojisi”dir. Gizli-Isı ve Atık-Isı kaynaklarını yenilebilir enerji kaynağı gibi kullanan patentli enerji (elektrik, ısıtma, soğutma) ve havadan su üretme derin teknolojisi girişimidir."
     },
     {
       "slug": "researchia-teknoloji",
@@ -2316,7 +2392,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Rovense Robotik olarak Endüstriyel alandaki sorunların ortadan kaldırılması, kalitenin artırılması, yüksek verimliliğin sağlanması yönündeki hedeflere ulaştıran optimum çözümler sunmaktayız."
     },
     {
       "slug": "rsi-muhendislik",
@@ -2332,7 +2409,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "RSI Mühendislik 10 yılı aşkın çalışan çalışma ekibi ile savunma ve raylı sistemler şirketlerinde çözüm ortak olmak için kurulmuştur. Firmamız, savunma ve raylı işletim sistemleri AR-GE ve üretim süreçlerini yürütmektedir."
     },
     {
       "slug": "s4con-teknoloji",
@@ -2355,7 +2433,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Finansal hedeflerinizi gerçekleştirmek için güvenilir danışmanlık hizmeti arıyorsanız, Saintadviser olarak buradayız. Yatırımın inceliklerinden finansal temelli tüm planlamalarınıza kadar geniş bir yelpazede profesyonel ekibimizle sizlere rehberlik ediyoruz."
     },
     {
       "slug": "sai-enerji-ltd-sti",
@@ -2380,7 +2459,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "An AI-native studio since 2017: we build, sell and run our own 20 apps; Amazon seller software and consulting; and we ship your app the same way, live in weeks."
     },
     {
       "slug": "sandtable-studio-oyun",
@@ -2446,7 +2526,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "ParkoMobil, abfGO ve abfPass ile otopark yönetimi, biletleme ve kimlik okuma çözümlerinde Türkiye'nin güvenilir yazılım ortağı. 2009'dan bu yana 15+ referans proje."
     },
     {
       "slug": "sinirli-sorumlu-nilufer-tarimsal-kalkinma-kooperatifi",
@@ -2481,7 +2562,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Discover, classify and protect sensitive data with Siberson Veriket Data Discovery, Siberson Veriket Data Classification, Siberson Verikor DLP and Siberson Verifim FIM — four products from one vendor."
     },
     {
       "slug": "sinwex-teknoloji",
@@ -2544,7 +2626,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Doğru Yazılım, Logo Yazılım Bursa Yetkili Bayii , Yazılım Çözümleri."
     },
     {
       "slug": "sonofarma",
@@ -2557,7 +2640,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Sonofarma, Bursa'da nanoteknoloji tabanlı kozmetik, gıda takviyesi ve tarımsal ürünler geliştirir. Dr.US, Celestina Derma, Bestozone markaları; GMP uyumlu fason dolum ve private label üretim."
     },
     {
       "slug": "sopyo",
@@ -2570,7 +2654,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Sopyo ile pazaryeri ve e-ticaret kanallarınızdaki ürün, stok, sipariş, fatura ve kargo süreçlerini tek panelden yönetin. 7 gün ücretsiz deneyin."
     },
     {
       "slug": "sorsware-bilisim",
@@ -2586,7 +2671,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "2004 yılında kurulan sOrs Şirketler Grubu'na bağlı olarak faaliyet gösteren Sorsware Yazılım firması kuruluşundan itibaren bankalar, telekomünikasyon firmaları gibi kurumsal firmalar tarafından kullanılan ve önemli ölçüde işyükünü hafifleten, hata payını azaltan ve zaman tasarrufu yapan kendi yazılımlarını…"
     },
     {
       "slug": "soyut-mekatronik",
@@ -2609,7 +2695,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Spikedge (Bursa): gömülü Linux ve Yocto BSP, TI SoC'lerde EtherCAT bring-up ve zamanlama ölçümü, kenarda yapay zekâ, düşük gecikmeli video, sentetik veri."
     },
     {
       "slug": "sps-test-sistemleri",
@@ -2622,7 +2709,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "SPS Psikoteknik; psikoteknik test cihazı, yazılım lisansı, kontör ve eğitim çözümleri sunar. Yüksek doğruluk, hızlı raporlama ve güçlü teknik destek."
     },
     {
       "slug": "step",
@@ -2665,7 +2753,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Tedarikçilerin trend ürünlerini seç, satış kanalına tek tıkla ekle. Sipariş gelince paketleme ve kargoyu tedarikçi yapar; aradaki kâr senin."
     },
     {
       "slug": "takimform-metal-muhendislik",
@@ -2714,7 +2803,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Makinelerinizden anlık üretim verisi toplayan, duruşları ve verimliliği ölçen, size gerçek rakamlarla karar aldıran sistem. MES, enerji izleme ve yapay zeka çözümleri."
     },
     {
       "slug": "temas-ar-ge",
@@ -2726,7 +2816,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "TEMAS AR-GE: TÜBİTAK ve diğer Ar-Ge destek programları danışmanlığı, Ar-Ge merkezi kurulumu, bilgisayar destekli modelleme, analiz ve tasarım. Uludağ Üniversitesi ULUTEK Teknoparkı, Bursa."
     },
     {
       "slug": "terapi-yazilim",
@@ -2762,7 +2853,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Theadx DSP provides advertising agencies, brands and advertisers with programmatic acquisition and real-time reporting with a wide range of targeting options."
     },
     {
       "slug": "tipplus-yazilim-ve-bilisim",
@@ -2812,7 +2904,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "trex, yazılım ve Ar-Ge alanındaki uzmanlığıyla işletmelere teknolojik çözümler sağlayarak verimliliği artırır."
     },
     {
       "slug": "trinogate-teknoloji",
@@ -2848,7 +2941,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "1973 yılında kurulan TUSAŞ, ürettiği özgün ürünlerin yanı sıra çok uluslu şirketlerle işbirlikleri yürüten, havacılık ve uzay sanayisinde söz sahibi bir şirkettir."
     },
     {
       "slug": "turker-yazilim-bilgi-sistemleri-ve-teknolojileri-mob-ith-ihr-paz-san-tic-ltd-sti",
@@ -2888,7 +2982,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Uludağ Bilişim, 2002 yılından günümüze 75+ farklı sektöre ve işletmelere uyumlu; sağlık, muhasebe, e-ticaret, mobil teknoloji ve yazılım çözümleri sunar"
     },
     {
       "slug": "uludag-cevre-tek-ar-ge-mer-ltd-sti",
@@ -2918,7 +3013,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "TÜBİTAK tarafından üniversite-sanayi işbirliği çerçevesinde Ar-Ge projeleri oluşturma, geliştirme, fikri ve sınai mülkiyet haklarının tescili ve korunması, pazarlanması, ticarileştirilmesi, girişim sermayesi desteği, kuluçka merkezi kurma, iş rehberliği, danışmanlık ve eğitim hizmetleri sağlama, bu konularda…"
     },
     {
       "slug": "umak",
@@ -2945,7 +3041,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Üstünova Engineering and R&D — Systems Engineering solutions in Defense, Aviation, Automotive, and Energy sectors."
     },
     {
       "slug": "vander-kompozit-ve-deniz-araclari",
@@ -2959,7 +3056,8 @@
       "types": [
         "Kuluçka"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Vander eFoil board, mast ve kanat üretimi Suyun Üzerinde Özgürlük , Geleceği şekil veriyoruz. Fiberglass ve karbon fiber ile model , kalıp, ürün üretimi."
     },
     {
       "slug": "vb-ap-bilisim",
@@ -2985,7 +3083,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Vercial Games is an independent game studio from Bursa, Turkey, and the developer of the western-steampunk FPS Papa Needs a Headshot."
     },
     {
       "slug": "vimansys-arge",
@@ -2999,7 +3098,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Innovative Engineering & Manufacturing Digital Solutions"
     },
     {
       "slug": "volt-flow-batarya",
@@ -3022,7 +3122,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Banka ürünlerini tek panelden görüntüleme, işleme, raporlama ve aktarım hizmeti sağlayan uçtan uca açık bankacılık çözüm platformudur."
     },
     {
       "slug": "winter-yazilim",
@@ -3035,7 +3136,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Bulutmu, ücretsiz paketi olan ön muhasebe programıdır: e-Fatura, e-Arşiv, cari, stok ve Mali Asistan bir arada. Ücretsiz paketin süresi yok, kart istenmez."
     },
     {
       "slug": "wise-muhendislik",
@@ -3061,7 +3163,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Wiome yazılım akıllı ev sistemleri, kablosuz wifi otopark kapı, otopark bariyeri, site blok apartman yaya giriş kapı kontrol sistemleri geliştirir."
     },
     {
       "slug": "yakamoz-yazilim",
@@ -3106,7 +3209,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Yalın Software, 2001'den beri üretim sektörüne IBS ERP ve kurumsal iş yazılımları geliştirir; kurulumu alanında uzman danışmanlarla yapar."
     },
     {
       "slug": "yapisoft-yazilim-as",
@@ -3119,7 +3223,8 @@
         "Ar-Ge"
       ],
       "logoFromSite": true,
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "İnşaat, emlak, gayrimenkul ve devremülk firmaları için geliştirilmiş CRM, satış ve ofis yönetimi yazılımları. Müşteri ilişkilerinizi yönetin, süreçlerinizi dijitalleştirin, satışlarınızı artırın."
     },
     {
       "slug": "yeditek-yeni-dijital-teknolojiler-as",
@@ -3132,7 +3237,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "frame": "ok"
+      "frame": "ok",
+      "siteDescription": "Yeditek, endüstriyel alandaki ihtiyaçlar için anahtar teslim görüntü işleme ve yapay zeka çözümleri sunmak amacıyla faaliyet göstermektedir. Çözüme ihtiyaç duyulan problemler; endüstriyel alanda tecrübeli mühendislik kadromuz tarafından detaylı olarak analiz edilir, maksimum fayda sağlayacak en doğru çözüme beraber…"
     },
     {
       "slug": "yestek",
@@ -3208,7 +3314,8 @@
         "Kuluçka"
       ],
       "logoFromSite": true,
-      "frame": "blocked"
+      "frame": "blocked",
+      "siteDescription": "Bursa Ulutek Teknokent'te hizmet veren Zentech Yazılım; CRM, ERP, MRP, MES, Web Geliştirme, Mobil Uygulama ve Yapay Zeka çözümleri sunar."
     }
   ]
 }

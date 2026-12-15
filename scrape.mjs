@@ -137,28 +137,48 @@ async function detail(slug) {
 }
 
 /**
- * Can the site be shown in an iframe on another (https) site?
+ * Visits a company website: can it be shown in an iframe on another (https) site, and what does it say about itself?
  * @param {string} url
- * @returns {Promise<"ok" | "blocked" | "insecure" | "error" | "unreachable">}
+ * @returns {Promise<{ frame: "ok" | "blocked" | "insecure" | "error" | "unreachable", description?: string }>}
  */
-async function frameCheck(url) {
+async function checkSite(url) {
+    let res;
+    let html = "";
     try {
-        const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (firmalar-scraper)" }, signal: AbortSignal.timeout(12000) });
-        await res.body?.cancel();
-        if (!res.ok) {
-            return "error";
-        }
-        if (!res.url.startsWith("https:")) {
-            return "insecure";
-        }
-        const ancestors = (res.headers.get("content-security-policy") ?? "").match(/frame-ancestors([^;]*)/i);
-        if (res.headers.get("x-frame-options") || (ancestors && !/(^|\s)\*(\s|$)/.test(ancestors[1]))) {
-            return "blocked";
-        }
-        return "ok";
+        res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (firmalar-scraper)" }, signal: AbortSignal.timeout(12000) });
+        html = await res.text();
     } catch {
-        return "unreachable";
+        return { frame: "unreachable" };
     }
+    if (!res.ok) {
+        return { frame: "error" };
+    }
+
+    /** @type {"ok" | "blocked" | "insecure"} */
+    let frame = "ok";
+    const ancestors = (res.headers.get("content-security-policy") ?? "").match(/frame-ancestors([^;]*)/i);
+    if (!res.url.startsWith("https:")) {
+        frame = "insecure";
+    } else if (res.headers.get("x-frame-options") || (ancestors && !/(^|\s)\*(\s|$)/.test(ancestors[1]))) {
+        frame = "blocked";
+    }
+
+    // <meta name="description">, falling back to the social-media variants
+    const metas = [...html.matchAll(/<meta\b[^>]*>/gi)].map((m) => m[0]);
+    let description = "";
+    for (const name of ["description", "og:description", "twitter:description"]) {
+        const tag = metas.find((m) => new RegExp(`(name|property)\\s*=\\s*["']${name}["']`, "i").test(m));
+        const content = tag?.match(/content\s*=\s*(?:"([^"]*)"|'([^']*)')/i);
+        description = decode(content?.[1] ?? content?.[2] ?? "").replace(/\s+/g, " ").trim();
+        if (description) {
+            break;
+        }
+    }
+    if (description.length > 320) {
+        description = description.slice(0, 320).replace(/\s+\S*$/, "") + "…";
+    }
+    // Too short to say anything beyond the name
+    return description.length >= 30 ? { frame, description } : { frame };
 }
 
 /** @template T, R @param {T[]} items @param {(item: T) => Promise<R>} fn */
@@ -198,9 +218,13 @@ const companies = await pool(slugs, async (slug) => ({ ...(await detail(slug)), 
 companies.sort((a, b) => a.name.localeCompare(b.name, "tr"));
 await fillLogos(companies);
 
-console.log("checking which websites can be previewed…");
+console.log("visiting company websites…");
 await pool(companies.filter((c) => c.website), async (c) => {
-    c.frame = await frameCheck(c.website);
+    const site = await checkSite(c.website);
+    c.frame = site.frame;
+    if (site.description) {
+        c.siteDescription = site.description;
+    }
 });
 
 await mkdir(new URL("./data/", import.meta.url), { recursive: true });

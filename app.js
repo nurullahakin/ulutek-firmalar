@@ -1,7 +1,7 @@
 /**
  * @typedef {{ slug: string, name: string, logo: string | null, phone?: string, website?: string,
  *   address?: string, email?: string, founded?: string, contactPerson?: string, contactTitle?: string,
- *   about: string | null, url: string, types: string[], frame?: "ok" | "blocked" | "insecure" | "error" | "unreachable" }} Company
+ *   about: string | null, url: string, types: string[], siteDescription?: string, frame?: "ok" | "blocked" | "insecure" | "error" | "unreachable" }} Company
  */
 
 const TYPE_KEY = "firmalar.type";
@@ -358,6 +358,9 @@ function showPreview(card, c) {
         frame.addEventListener("load", () => preview.classList.add("loaded"));
         body.replaceChildren(frame);
     }
+    const desc = $("preview-desc");
+    desc.textContent = c.siteDescription ?? "";
+    desc.hidden = !desc.textContent;
 
     const r = card.getBoundingClientRect();
     const gap = 12;
@@ -367,11 +370,10 @@ function showPreview(card, c) {
         left = r.left - gap - PREVIEW_W;
     }
     left = Math.max(edge, left);
-    const height = PREVIEW_H + 32;
-    const top = Math.min(Math.max(edge, r.top), innerHeight - height - edge);
     preview.style.left = `${left}px`;
-    preview.style.top = `${top}px`;
     preview.hidden = false;
+    const top = Math.min(Math.max(edge, r.top), innerHeight - preview.offsetHeight - edge);
+    preview.style.top = `${top}px`;
 }
 
 grid.addEventListener("pointerover", (e) => {
