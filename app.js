@@ -304,7 +304,8 @@ document.addEventListener("keydown", (e) => {
 });
 
 // Website preview on hover (only sites that allow being framed)
-const PREVIEW_DELAY = 700;
+const PREVIEW_WAIT = 250; // then a countdown bar on the card
+const PREVIEW_COUNTDOWN = 500;
 const PREVIEW_W = 480;
 const PREVIEW_H = 320;
 const PREVIEW_SCALE = PREVIEW_W / 1280;
@@ -320,10 +321,29 @@ const FRAME_PROBLEMS = {
 /** Card whose preview is open. @type {Element | null} */
 let previewCard = null;
 let openTimer = 0;
+let countdownTimer = 0;
 let closeTimer = 0;
+/** Card counting down to its preview. @type {Element | null} */
+let pendingCard = null;
+
+function cancelOpen() {
+    clearTimeout(openTimer);
+    clearTimeout(countdownTimer);
+    pendingCard?.classList.remove("counting");
+    pendingCard = null;
+}
+
+/** @param {Element} card @param {Company} c */
+function startOpen(card, c) {
+    cancelOpen();
+    pendingCard = card;
+    /** @type {HTMLElement} */ (card).style.setProperty("--countdown", `${PREVIEW_COUNTDOWN}ms`);
+    countdownTimer = setTimeout(() => card.classList.add("counting"), PREVIEW_WAIT);
+    openTimer = setTimeout(() => showPreview(card, c), PREVIEW_WAIT + PREVIEW_COUNTDOWN);
+}
 
 function hidePreview() {
-    clearTimeout(openTimer);
+    cancelOpen();
     clearTimeout(closeTimer);
     previewCard = null;
     preview.hidden = true;
@@ -388,16 +408,16 @@ grid.addEventListener("pointerover", (e) => {
         return;
     }
     // An open preview stays while the mouse crosses other cards on its way to it
-    clearTimeout(openTimer);
+    cancelOpen();
     const c = companies.find((x) => `#${x.slug}` === card.getAttribute("href"));
     if (c?.website && innerWidth >= 900) {
-        openTimer = setTimeout(() => showPreview(card, c), PREVIEW_DELAY);
+        startOpen(card, c);
     }
 });
 grid.addEventListener("pointerout", (e) => {
     const card = /** @type {Element} */ (e.target).closest(".card");
     if (card && !card.contains(/** @type {Node} */ (e.relatedTarget))) {
-        clearTimeout(openTimer);
+        cancelOpen();
         if (card === previewCard) {
             scheduleClose();
         }
@@ -405,7 +425,7 @@ grid.addEventListener("pointerout", (e) => {
 });
 preview.addEventListener("pointerenter", () => {
     clearTimeout(closeTimer);
-    clearTimeout(openTimer);
+    cancelOpen();
 });
 preview.addEventListener("pointerleave", (e) => {
     if (!previewCard?.contains(/** @type {Node} */ (e.relatedTarget))) {

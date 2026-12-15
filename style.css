@@ -299,6 +299,7 @@ main.wrap {
 }
 
 .card {
+    position: relative;
     display: flex;
     flex-direction: column;
     height: 100%;
@@ -309,6 +310,29 @@ main.wrap {
     color: inherit;
     text-decoration: none;
     transition: box-shadow .15s, border-color .15s;
+}
+
+/* Countdown to the website preview */
+.card::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    height: 3px;
+    background: var(--accent);
+    transform: scaleX(0);
+    transform-origin: left;
+}
+
+.card.counting::after {
+    animation: countdown var(--countdown) linear forwards;
+}
+
+@keyframes countdown {
+    to {
+        transform: scaleX(1);
+    }
 }
 
 .card:hover,
