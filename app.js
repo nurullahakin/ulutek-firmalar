@@ -178,7 +178,7 @@ function renderGaps() {
 
 function updateGapButton() {
     gapBtn.classList.toggle("on", gaps.length > 0);
-    $("gap-label").textContent = gaps.length === 0 ? "Eksik bilgi" : gaps.length === 1 ? GAPS[gaps[0]][0] : `${gaps.length} filtre`;
+    $("gap-label").textContent = gaps.length === 0 ? "Eksik bilgi filtresi" : gaps.length === 1 ? GAPS[gaps[0]][0] : `${gaps.length} filtre`;
 }
 
 /** @param {boolean} open */
