@@ -1,3 +1,5 @@
+import { delegate } from "https://esm.sh/tippy.js@6.3.7";
+
 /**
  * @typedef {{ slug: string, name: string, logo: string | null, phone?: string, website?: string,
  *   address?: string, email?: string, founded?: string, contactPerson?: string, contactTitle?: string,
@@ -20,6 +22,7 @@ const GAPS = {
 const TYPES = ["Tümü", "Ar-Ge", "Kuluçka"];
 
 const ICONS = {
+    search: '<svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>',
     globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
     phone: '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
     mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
@@ -245,7 +248,7 @@ function renderDetail(c) {
         <div class="d-head">
             <div class="logo">${logoHtml(c)}</div>
             <div>
-                <h2>${esc(c.name)}</h2>
+                <h2>${esc(c.name)} <a class="icon-btn web-search" href="https://www.google.com/search?q=${encodeURIComponent(c.name)}" target="_blank" rel="noopener" aria-label="Google'da ara">${ICONS.search}</a></h2>
                 <div class="sub">${badges(c.types)}<a class="source" href="${esc(c.url)}" target="_blank" rel="noopener">Ulutek Partnerim profili ${ICONS.external}</a></div>
             </div>
         </div>
@@ -276,6 +279,16 @@ dlg.addEventListener("click", (e) => {
         dlg.close();
     }
 });
+// Tooltips on icon buttons in the detail popup; inside the dialog so they show above it
+delegate($("detail"), {
+    target: ".web-search",
+    content: (el) => el.getAttribute("aria-label") ?? "",
+    appendTo: () => dlg,
+    delay: [600, 0], // only when the cursor rests on it, not when passing over
+    theme: "app",
+    touch: false,
+});
+
 $("close").addEventListener("click", () => dlg.close());
 window.addEventListener("hashchange", syncHash);
 
