@@ -1,0 +1,328 @@
+/**
+ * @typedef {{ slug: string, name: string, logo: string | null, phone?: string, website?: string,
+ *   address?: string, email?: string, founded?: string, contactPerson?: string, contactTitle?: string,
+ *   about: string | null, url: string, types: string[] }} Company
+ */
+
+const TYPE_KEY = "firmalar.type";
+const GAP_KEY = "firmalar.gaps";
+
+/** Data checks, for finding companies with incomplete info. @type {Record<string, [string, (c: Company) => boolean]>} */
+const GAPS = {
+    noLogo: ["Logosuz", (c) => !c.logo],
+    siteLogo: ["Logo siteden", (c) => Boolean(c.logoFromSite)],
+    noWebsite: ["Web sitesi yok", (c) => !c.website],
+    noAbout: ["Açıklama yok", (c) => !c.about],
+    noPhone: ["Telefon yok", (c) => !c.phone],
+};
+const TYPES = ["Tümü", "Ar-Ge", "Kuluçka"];
+
+const ICONS = {
+    globe: '<svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg>',
+    phone: '<svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>',
+    mail: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>',
+    pin: '<svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-12a7 7 0 0 1 14 0c0 5.8-7 12-7 12"/><circle cx="12" cy="9" r="2.5"/></svg>',
+    user: '<svg viewBox="0 0 24 24"><circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/></svg>',
+    calendar: '<svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg>',
+    external: '<svg viewBox="0 0 24 24"><path d="M14 4h6v6M20 4l-9 9M18 14v5a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1V7a1 1 0 0 1 1-1h5"/></svg>',
+};
+
+const $ = (/** @type {string} */ id) => /** @type {HTMLElement} */ (document.getElementById(id));
+const q = /** @type {HTMLInputElement} */ ($("q"));
+const grid = $("grid");
+const dlg = /** @type {HTMLDialogElement} */ ($("dlg"));
+
+/** @param {string} s */
+function esc(s) {
+    return s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
+}
+
+/** Lowercase, Turkish-aware, diacritics-insensitive. @param {string} s */
+function norm(s) {
+    return s.toLocaleLowerCase("tr")
+        .replace(/ı/g, "i").replace(/ş/g, "s").replace(/ğ/g, "g")
+        .replace(/ü/g, "u").replace(/ö/g, "o").replace(/ç/g, "c")
+        .normalize("NFD").replace(/[̀-ͯ]/g, "");
+}
+
+/** @param {string} url */
+function domain(url) {
+    try {
+        return new URL(url).hostname.replace(/^www\./, "");
+    } catch {
+        return url;
+    }
+}
+
+/** 8502429690 -> 0850 242 96 90 @param {string} p */
+function formatPhone(p) {
+    const d = p.replace(/\D/g, "").replace(/^(90|0)(?=\d{10}$)/, "");
+    return d.length === 10 ? `0${d.slice(0, 3)} ${d.slice(3, 6)} ${d.slice(6, 8)} ${d.slice(8)}` : p;
+}
+
+/** Initials + a stable hue for companies without a logo. @param {string} name */
+function monogram(name) {
+    const words = name.replace(/[^\p{L}\p{N} ]/gu, " ").split(/\s+/).filter(Boolean);
+    const letters = (words.length > 1 ? words[0][0] + words[1][0] : (words[0] ?? "?").slice(0, 2)).toLocaleUpperCase("tr");
+    let h = 0;
+    for (const ch of name) {
+        h = (h * 31 + ch.charCodeAt(0)) % 360;
+    }
+    return `<span class="mono" style="--h:${h}">${esc(letters)}</span>`;
+}
+
+/** @param {Company} c */
+function logoHtml(c) {
+    if (!c.logo) {
+        return monogram(c.name);
+    }
+    const light = lightLogos.get(c.logo) ? ' class="light"' : "";
+    return `<img src="${esc(c.logo)}"${light} alt="" loading="lazy" data-name="${esc(c.name)}">`;
+}
+
+/** @param {string[]} types */
+function badges(types) {
+    return types.map((t) => `<span class="badge ${t === "Ar-Ge" ? "arge" : "kulucka"}">${esc(t)}</span>`).join("");
+}
+
+/** Logo src -> is it mostly white on transparent? Only same-origin logos can be read. @type {Map<string, boolean>} */
+const lightLogos = new Map();
+const probe = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
+
+/** @param {HTMLImageElement} img */
+function isLightLogo(img) {
+    const size = 48;
+    probe.canvas.width = probe.canvas.height = size;
+    probe.clearRect(0, 0, size, size);
+    probe.drawImage(img, 0, 0, size, size);
+    const px = probe.getImageData(0, 0, size, size).data;
+    let opaque = 0;
+    let light = 0;
+    for (let i = 0; i < px.length; i += 4) {
+        if (px[i + 3] > 128) {
+            opaque++;
+            if (0.299 * px[i] + 0.587 * px[i + 1] + 0.114 * px[i + 2] > 200) {
+                light++;
+            }
+        }
+    }
+    const transparent = size * size - opaque;
+    return transparent > size * size * 0.05 && opaque > 0 && light / opaque > 0.4;
+}
+
+// White logos -> dark box
+document.addEventListener("load", (e) => {
+    const img = e.target;
+    if (!(img instanceof HTMLImageElement) || !img.dataset.name) {
+        return;
+    }
+    const src = img.getAttribute("src") ?? "";
+    if (!lightLogos.has(src)) {
+        let light = false;
+        if (!/^https?:/.test(src)) {
+            try {
+                light = isLightLogo(img);
+            } catch {
+                // unreadable image
+            }
+        }
+        lightLogos.set(src, light);
+    }
+    img.classList.toggle("light", lightLogos.get(src));
+}, true);
+
+// Broken logo -> monogram
+document.addEventListener("error", (e) => {
+    const img = e.target;
+    if (img instanceof HTMLImageElement && img.dataset.name) {
+        img.outerHTML = monogram(img.dataset.name);
+    }
+}, true);
+
+/** @type {Company[]} */
+let companies = [];
+/** @type {string[]} */
+let haystack = [];
+let type = localStorage.getItem(TYPE_KEY) ?? "Tümü";
+if (!TYPES.includes(type)) {
+    type = "Tümü";
+}
+
+/** Checked data checks; a company must pass all of them. @type {string[]} */
+let gaps = [];
+try {
+    gaps = JSON.parse(localStorage.getItem(GAP_KEY) ?? "[]").filter((/** @type {string} */ k) => k in GAPS);
+} catch {
+    gaps = [];
+}
+const old = localStorage.getItem("firmalar.gap"); // single-choice version
+if (old) {
+    if (old in GAPS && !gaps.length) {
+        gaps = [old];
+        localStorage.setItem(GAP_KEY, JSON.stringify(gaps));
+    }
+    localStorage.removeItem("firmalar.gap");
+}
+const gapBtn = $("gap-btn");
+const gapPanel = $("gap-panel");
+
+function renderGaps() {
+    gapPanel.innerHTML = Object.entries(GAPS).map(([key, [label, test]]) => `
+        <label><input type="checkbox" value="${key}"${gaps.includes(key) ? " checked" : ""}>
+        <span>${label}</span><span class="n">${companies.filter(test).length}</span></label>`).join("");
+    updateGapButton();
+}
+
+function updateGapButton() {
+    gapBtn.classList.toggle("on", gaps.length > 0);
+    $("gap-label").textContent = gaps.length === 0 ? "Eksik bilgi" : gaps.length === 1 ? GAPS[gaps[0]][0] : `${gaps.length} filtre`;
+}
+
+/** @param {boolean} open */
+function toggleGapPanel(open) {
+    gapPanel.hidden = !open;
+    gapBtn.setAttribute("aria-expanded", String(open));
+}
+
+function renderTypes() {
+    $("types").innerHTML = TYPES.map((t) => {
+        const n = t === "Tümü" ? companies.length : companies.filter((c) => c.types.includes(t)).length;
+        return `<button role="radio" aria-checked="${t === type}" data-type="${t}">${t}<span>${n}</span></button>`;
+    }).join("");
+}
+
+function render() {
+    const terms = norm(q.value).split(/\s+/).filter(Boolean);
+    const list = companies.filter((c, i) =>
+        (type === "Tümü" || c.types.includes(type)) && gaps.every((k) => GAPS[k][1](c)) && terms.every((t) => haystack[i].includes(t)));
+
+    grid.innerHTML = list.map((c) => `
+        <li>
+            <a class="card" href="#${esc(c.slug)}">
+                <div class="logo">${logoHtml(c)}</div>
+                <div class="body">
+                    <h2>${esc(c.name)}</h2>
+                    <div class="sub">
+                        ${badges(c.types)}
+                        ${c.website ? `<span class="site">${esc(domain(c.website))}</span>` : ""}
+                    </div>
+                </div>
+            </a>
+        </li>`).join("");
+
+    $("count").textContent = list.length === companies.length ? `${list.length} firma` : `${list.length} / ${companies.length} firma`;
+    $("empty").hidden = list.length > 0;
+}
+
+/** @param {Company} c */
+function renderDetail(c) {
+    /** @type {[string, string][]} */
+    const rows = [];
+    if (c.website) {
+        rows.push(["globe", `<a href="${esc(c.website)}" target="_blank" rel="noopener">${esc(domain(c.website))}</a>`]);
+    }
+    if (c.phone) {
+        rows.push(["phone", `<a href="tel:${esc(c.phone.replace(/[^\d+]/g, ""))}">${esc(formatPhone(c.phone))}</a>`]);
+    }
+    if (c.email) {
+        rows.push(["mail", `<a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`]);
+    }
+    if (c.address) {
+        rows.push(["pin", esc(c.address)]);
+    }
+    if (c.contactPerson) {
+        rows.push(["user", esc(c.contactPerson) + (c.contactTitle ? ` <span class="muted">· ${esc(c.contactTitle)}</span>` : "")]);
+    }
+    if (c.founded) {
+        rows.push(["calendar", `Kuruluş ${esc(c.founded)}`]);
+    }
+
+    $("detail").innerHTML = `
+        <div class="d-head">
+            <div class="logo">${logoHtml(c)}</div>
+            <div>
+                <h2>${esc(c.name)}</h2>
+                <div class="sub">${badges(c.types)}<a class="source" href="${esc(c.url)}" target="_blank" rel="noopener">Ulutek Partnerim profili ${ICONS.external}</a></div>
+            </div>
+        </div>
+        ${rows.length ? `<ul class="facts">${rows.map(([icon, html]) => `<li>${ICONS[icon]}<span>${html}</span></li>`).join("")}</ul>` : ""}
+        ${c.about ? `<div class="about">${esc(c.about)}</div>` : ""}`;
+}
+
+function syncHash() {
+    const slug = decodeURIComponent(location.hash.slice(1));
+    const c = companies.find((x) => x.slug === slug);
+    if (c) {
+        renderDetail(c);
+        if (!dlg.open) {
+            dlg.showModal();
+        }
+    } else if (dlg.open) {
+        dlg.close();
+    }
+}
+
+dlg.addEventListener("close", () => {
+    if (location.hash) {
+        history.replaceState(null, "", location.pathname + location.search);
+    }
+});
+dlg.addEventListener("click", (e) => {
+    if (e.target === dlg) {
+        dlg.close();
+    }
+});
+$("close").addEventListener("click", () => dlg.close());
+window.addEventListener("hashchange", syncHash);
+
+q.addEventListener("input", render);
+q.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && q.value) {
+        q.value = "";
+        render();
+    }
+});
+gapBtn.addEventListener("click", () => toggleGapPanel(gapPanel.hidden));
+gapPanel.addEventListener("change", () => {
+    gaps = [...gapPanel.querySelectorAll("input:checked")].map((el) => /** @type {HTMLInputElement} */ (el).value);
+    localStorage.setItem(GAP_KEY, JSON.stringify(gaps));
+    updateGapButton();
+    render();
+});
+document.addEventListener("click", (e) => {
+    if (!gapPanel.hidden && !$("gaps").contains(/** @type {Node} */ (e.target))) {
+        toggleGapPanel(false);
+    }
+});
+document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape" && !gapPanel.hidden) {
+        toggleGapPanel(false);
+        gapBtn.focus();
+    }
+});
+
+$("types").addEventListener("click", (e) => {
+    const btn = /** @type {HTMLElement} */ (e.target).closest("button");
+    if (btn?.dataset.type) {
+        type = btn.dataset.type;
+        localStorage.setItem(TYPE_KEY, type);
+        renderTypes();
+        render();
+    }
+});
+
+try {
+    const res = await fetch("data/firmalar.json", { cache: "no-cache" });
+    const data = await res.json();
+    companies = data.companies;
+    haystack = companies.map((c) => norm([c.name, c.website ?? "", c.about ?? "", c.contactPerson ?? ""].join(" ")));
+    const date = new Date(data.scrapedAt).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" });
+    $("meta").innerHTML = `Kaynak: <a href="${esc(data.source)}" target="_blank" rel="noopener">ulutekpartnerim.com</a> · Güncelleme: ${date}`;
+    renderTypes();
+    renderGaps();
+    render();
+    syncHash();
+} catch (err) {
+    $("count").textContent = "Veri yüklenemedi.";
+    console.error(err);
+}

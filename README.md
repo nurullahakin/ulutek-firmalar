@@ -1,0 +1,32 @@
+# Ulutek Firmaları
+
+A searchable list of the companies on [ulutekpartnerim.com/firmalar](https://ulutekpartnerim.com/firmalar).
+
+## Update the data
+
+```sh
+npm install
+node scrape.mjs
+```
+
+Needs Node 18+. It reads every list page and company profile (~1 min) and writes `data/firmalar.json`.
+
+Companies without a logo get one from their own website, saved in `data/logos/` (SVGs are converted to PNG). Found logos are kept between runs; delete a file to look again, or run only this step with `node logos.mjs`. To fix a wrong pick, add `"slug": "image url"` to `logo-overrides.json`, or `"slug": null` to skip that company.
+
+## Run
+
+The page loads the JSON with `fetch`, so it needs a static server:
+
+```sh
+python -m http.server
+```
+
+Then open http://localhost:8000.
+
+- Search matches names, websites and descriptions, ignoring Turkish letters (`bilisim` finds `Bilişim`).
+- Filter by type (Ar-Ge / Kuluçka) and by missing info (no logo, no website, no description, no phone, logo found on the company site) to check data gaps.
+- Click a card for the details. `#slug` in the URL opens that company directly.
+
+## Screenshot
+
+![screenshot](screenshot.png)

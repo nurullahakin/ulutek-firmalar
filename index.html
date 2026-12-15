@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Ulutek Firmaları</title>
+    <link rel="stylesheet" href="style.css">
+    <script type="module" src="app.js"></script>
+</head>
+<body>
+    <header class="top">
+        <div class="wrap">
+            <h1>Ulutek Teknopark Firmaları</h1>
+            <p class="meta" id="meta"></p>
+        </div>
+    </header>
+
+    <div class="toolbar">
+        <div class="wrap toolbar-row">
+            <label class="search">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+                <input id="q" type="search" placeholder="Firma, alan veya web sitesi ara" autocomplete="off">
+            </label>
+            <div class="seg" id="types" role="radiogroup" aria-label="Firma tipi"></div>
+            <div class="gaps" id="gaps">
+                <button class="gap-btn" id="gap-btn" aria-haspopup="true" aria-expanded="false">
+                    <span id="gap-label">Eksik bilgi</span>
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+                </button>
+                <div class="gap-panel" id="gap-panel" hidden></div>
+            </div>
+        </div>
+    </div>
+
+    <main class="wrap">
+        <p class="count" id="count"></p>
+        <ul class="grid" id="grid"></ul>
+        <p class="empty" id="empty" hidden>Eşleşen firma yok.</p>
+    </main>
+
+    <dialog id="dlg">
+        <button class="close" id="close" aria-label="Kapat">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+        </button>
+        <div id="detail" tabindex="-1" autofocus></div>
+    </dialog>
+</body>
+</html>
