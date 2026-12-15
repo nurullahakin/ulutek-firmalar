@@ -384,7 +384,16 @@ function showPreview(card, c) {
     desc.textContent = c.siteDescription ?? "";
     desc.hidden = !desc.textContent;
 
-    const r = card.getBoundingClientRect();
+    preview.hidden = false;
+    placePreview();
+}
+
+/** Beside its card, inside the window. */
+function placePreview() {
+    if (!previewCard) {
+        return;
+    }
+    const r = previewCard.getBoundingClientRect();
     const gap = 12;
     const edge = 16;
     let left = r.right + gap;
@@ -392,9 +401,8 @@ function showPreview(card, c) {
         left = r.left - gap - PREVIEW_W;
     }
     left = Math.max(edge, left);
-    preview.style.left = `${left}px`;
-    preview.hidden = false;
     const top = Math.min(Math.max(edge, r.top), innerHeight - preview.offsetHeight - edge);
+    preview.style.left = `${left}px`;
     preview.style.top = `${top}px`;
 }
 
@@ -433,7 +441,9 @@ preview.addEventListener("pointerleave", (e) => {
     }
 });
 grid.addEventListener("click", hidePreview);
-window.addEventListener("scroll", hidePreview, { passive: true });
+// Follow the card when the page scrolls; leaving the card is handled by pointerout
+window.addEventListener("scroll", placePreview, { passive: true });
+window.addEventListener("resize", placePreview);
 window.addEventListener("blur", () => {
     // Clicking into the preview moves focus to its iframe; keep it open then
     if (!preview.contains(document.activeElement)) {
