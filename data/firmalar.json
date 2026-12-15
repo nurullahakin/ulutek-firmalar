@@ -1,5 +1,5 @@
 {
-  "scrapedAt": "2026-12-15T06:15:22.518Z",
+  "scrapedAt": "2026-12-15T08:22:36.321Z",
   "source": "https://ulutekpartnerim.com/firmalar",
   "companies": [
     {
@@ -12,7 +12,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "3m-havacilik",
@@ -25,7 +26,8 @@
       "url": "https://ulutekpartnerim.com/firma/3m-havacilik",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "act-otomotiv",
@@ -37,7 +39,8 @@
       "url": "https://ulutekpartnerim.com/firma/act-otomotiv",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "ait",
@@ -49,7 +52,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "ableup-bilisim-ve-teknoloji-ltd-sti",
@@ -76,7 +80,8 @@
       "url": "https://ulutekpartnerim.com/firma/adeko-grup",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "agno-bilisim-ve-yazilim-teknolojileri",
@@ -89,7 +94,8 @@
       "url": "https://ulutekpartnerim.com/firma/agno-bilisim-ve-yazilim-teknolojileri",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "akista-yazilim-limited-sirketi",
@@ -101,7 +107,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "akyildiz-arastirma-ve-gelistirme-teknolojileri-sanayi-ticaret-as",
@@ -125,7 +132,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "alpmac-takim-tezgahlari-makine-san-ve-tic-as",
@@ -137,7 +145,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "analitik-yazilim-donanim-bilisim-hizmetleri-sanve-ticltdsti",
@@ -152,7 +161,8 @@
       "url": "https://ulutekpartnerim.com/firma/analitik-yazilim-donanim-bilisim-hizmetleri-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "apra",
@@ -165,7 +175,8 @@
       "url": "https://ulutekpartnerim.com/firma/apra",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "arden-bilgi-teknolojileri",
@@ -178,7 +189,8 @@
       "url": "https://ulutekpartnerim.com/firma/arden-bilgi-teknolojileri",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "ardimer",
@@ -192,7 +204,8 @@
       "url": "https://ulutekpartnerim.com/firma/ardimer",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "arms-yazilim-muhendislik-danismanlik-limited-sirketi",
@@ -204,7 +217,8 @@
       "url": "https://ulutekpartnerim.com/firma/arms-yazilim-muhendislik-danismanlik-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "asaf-gunay-assa-yazilim-ve-danismanlik",
@@ -216,7 +230,8 @@
       "url": "https://ulutekpartnerim.com/firma/asaf-gunay-assa-yazilim-ve-danismanlik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "aslah-yapay-zeka",
@@ -228,7 +243,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "astramio-bilisim",
@@ -240,7 +256,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "aura-surdurulebilir-kimya-egitim-danismanlik-analiz-arge-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi",
@@ -262,7 +279,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "error"
     },
     {
       "slug": "avrotas-muhendislik",
@@ -274,7 +292,8 @@
       "url": "https://ulutekpartnerim.com/firma/avrotas-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "ayen-yazilim-ve-bilgi-sistemleri",
@@ -289,7 +308,8 @@
       "url": "https://ulutekpartnerim.com/firma/ayen-yazilim-ve-bilgi-sistemleri",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "b16-muhendislik",
@@ -300,7 +320,8 @@
       "url": "https://ulutekpartnerim.com/firma/b16-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "bambu-games",
@@ -312,7 +333,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "belsis",
@@ -324,7 +346,8 @@
       "url": "https://ulutekpartnerim.com/firma/belsis",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "bersy-elektronik",
@@ -346,7 +369,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "biodnatech",
@@ -392,7 +416,8 @@
       "url": "https://ulutekpartnerim.com/firma/biorobotec",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "biteg-yazilim-ve-danismanlik-ltdsti",
@@ -404,7 +429,8 @@
       "url": "https://ulutekpartnerim.com/firma/biteg-yazilim-ve-danismanlik-ltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "bizpark-bilisim-sanayi-ve-ticaret-limited-sirketi",
@@ -417,7 +443,8 @@
       "url": "https://ulutekpartnerim.com/firma/bizpark-bilisim-sanayi-ve-ticaret-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "blf-optik",
@@ -432,7 +459,8 @@
       "url": "https://ulutekpartnerim.com/firma/blf-optik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "bloomera-teknoloji",
@@ -444,7 +472,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "boryum-nano-teknoloji",
@@ -469,7 +498,8 @@
       "url": "https://ulutekpartnerim.com/firma/bren-ileri-teknoloji-enerji-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "civan-aricilik-bursa",
@@ -481,7 +511,8 @@
       "url": "https://ulutekpartnerim.com/firma/civan-aricilik-bursa",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "cmd-market",
@@ -493,7 +524,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "codebefore-bilisim",
@@ -506,7 +538,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "codexper-teknoloji-as",
@@ -519,7 +552,8 @@
       "url": "https://ulutekpartnerim.com/firma/codexper-teknoloji-as",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "coslat-siber-guvenlik",
@@ -540,7 +574,8 @@
       "url": "https://ulutekpartnerim.com/firma/cross4cloud",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "dampss-software",
@@ -566,7 +601,8 @@
       "url": "https://ulutekpartnerim.com/firma/daiichi-elektronik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "daka-muhendislik-015751425",
@@ -578,7 +614,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "danisman-bilgisayar-ltdsti",
@@ -592,7 +629,8 @@
       "url": "https://ulutekpartnerim.com/firma/danisman-bilgisayar-ltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "datacalyx",
@@ -604,7 +642,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "dc-nextgen",
@@ -616,7 +655,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "deka-arge-danismanlik-hizmetleri-santicltdsti",
@@ -640,7 +680,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "demirel-robotik",
@@ -653,7 +694,8 @@
       "url": "https://ulutekpartnerim.com/firma/demirel-robotik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "dengage",
@@ -666,7 +708,8 @@
       "url": "https://ulutekpartnerim.com/firma/dengage",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "devin-akademi",
@@ -678,7 +721,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "dialog-sistem",
@@ -691,7 +735,8 @@
       "url": "https://ulutekpartnerim.com/firma/dialog-sistem",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "digitheta-yazilim-ve-danismanlik-as",
@@ -704,7 +749,8 @@
       "url": "https://ulutekpartnerim.com/firma/digitheta-yazilim-ve-danismanlik-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "dms-yazilim-gelistirme",
@@ -726,7 +772,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "dogaustu-egitim-ve-danismanlik-bestami-bugra-ulger",
@@ -748,7 +795,8 @@
       "url": "https://ulutekpartnerim.com/firma/dr-doven-muhendislik-ve-teknoloji-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "dta-muhendislik",
@@ -763,7 +811,8 @@
       "url": "https://ulutekpartnerim.com/firma/dta-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "duygu-dostu-emotion-coaching",
@@ -796,7 +845,8 @@
       "url": "https://ulutekpartnerim.com/firma/ecd-yazilim-ve-bilisim-teknolojileri-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "ed-games",
@@ -808,7 +858,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "egt-kontrol",
@@ -820,7 +871,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "element-bilgisayar",
@@ -835,7 +887,8 @@
       "url": "https://ulutekpartnerim.com/firma/element-bilgisayar",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "elif-egen-adi-ortakligi",
@@ -847,7 +900,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "elmaksan-elektronik",
@@ -858,7 +912,8 @@
       "url": "https://ulutekpartnerim.com/firma/elmaksan-elektronik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "em-test-muhendislik",
@@ -870,7 +925,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "error"
     },
     {
       "slug": "emartek-endustriyel",
@@ -885,7 +941,8 @@
       "url": "https://ulutekpartnerim.com/firma/emartek-endustriyel",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "emayer-makine",
@@ -908,7 +965,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "emediquality-telesaglik",
@@ -920,7 +978,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "emisyo",
@@ -932,7 +991,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "emobino-muhendislik",
@@ -944,7 +1004,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "envora-ar-ge-muhendislik-as",
@@ -967,7 +1028,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "face-muhendislik-ltdsti",
@@ -992,7 +1054,8 @@
       "url": "https://ulutekpartnerim.com/firma/fcb-arge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "fcm-mobility-elektronik-as",
@@ -1004,7 +1067,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "ferkan-yedek-parca",
@@ -1016,7 +1080,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "fev-turkiye",
@@ -1028,7 +1093,8 @@
       "url": "https://ulutekpartnerim.com/firma/fev-turkiye",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "fizibil-muhendislik-yazilim",
@@ -1040,7 +1106,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "fladriw-bilisim",
@@ -1052,7 +1119,8 @@
       "url": "https://ulutekpartnerim.com/firma/fladriw-bilisim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "gani-otomasyon",
@@ -1064,7 +1132,8 @@
       "url": "https://ulutekpartnerim.com/firma/gani-otomasyon",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "ganime-ada-koruyucu",
@@ -1076,7 +1145,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "gk-cevre-cozumleri",
@@ -1097,7 +1167,8 @@
       "url": "https://ulutekpartnerim.com/firma/goya-ar-ge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "gorsentam",
@@ -1109,7 +1180,8 @@
       "url": "https://ulutekpartnerim.com/firma/gorsentam",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "gozde-arge",
@@ -1131,7 +1203,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "guncel-arge",
@@ -1156,7 +1229,8 @@
       "url": "https://ulutekpartnerim.com/firma/halmes-web-projeleri-yatirim-sanayi-ve-ticaret-anonim-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "helospv",
@@ -1179,7 +1253,8 @@
       "url": "https://ulutekpartnerim.com/firma/hendes-arge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "hidrometa-hidrolik-sistemler-ve-mekatronik-tasarim-sanve-ticltdsti",
@@ -1190,7 +1265,8 @@
       "url": "https://ulutekpartnerim.com/firma/hidrometa-hidrolik-sistemler-ve-mekatronik-tasarim-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "hipotenus-elektronik-ticaret-ve-yazilim-teknolojileri-as",
@@ -1203,7 +1279,8 @@
       "url": "https://ulutekpartnerim.com/firma/hipotenus-elektronik-ticaret-ve-yazilim-teknolojileri-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "hisartech-yazilim",
@@ -1225,7 +1302,8 @@
       "url": "https://ulutekpartnerim.com/firma/ig-yazilim-150336112",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "icarbon-kimya-arge-muhendislik-sanayi-ve-ticaret-limited-sirketi",
@@ -1237,7 +1315,8 @@
       "url": "https://ulutekpartnerim.com/firma/icarbon-kimya-arge-muhendislik-sanayi-ve-ticaret-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "infinityq",
@@ -1249,7 +1328,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "intex-cosulting",
@@ -1261,7 +1341,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "iplus",
@@ -1284,7 +1365,8 @@
       "url": "https://ulutekpartnerim.com/firma/ithinka-inovasyon",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "ithinka-uzay-havacilik",
@@ -1306,7 +1388,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "ibrahim-hakan-dedeoglu-qualitysoft-yazilim-150336159",
@@ -1317,7 +1400,8 @@
       "url": "https://ulutekpartnerim.com/firma/ibrahim-hakan-dedeoglu-qualitysoft-yazilim-150336159",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "iletisim-yazilim",
@@ -1351,7 +1435,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "inovasyon-yazilim",
@@ -1376,7 +1461,8 @@
       "url": "https://ulutekpartnerim.com/firma/kalen-inovasyon-proje-danismanlik-san-tic-ltd-sti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "kbt-bilisim",
@@ -1399,7 +1485,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "kesif-akilli-teknolojiler",
@@ -1411,7 +1498,8 @@
       "url": "https://ulutekpartnerim.com/firma/kesif-akilli-teknolojiler",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "kmz-enerji-ve-muhendislik-santicltdsti",
@@ -1433,7 +1521,8 @@
       "url": "https://ulutekpartnerim.com/firma/kolay-siparis",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "kolektif360",
@@ -1445,7 +1534,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "kozakod",
@@ -1477,7 +1567,8 @@
       "url": "https://ulutekpartnerim.com/firma/kul-elektronik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "kul-elektronik-medikal-robotik-yapay-zeka-sistemleri-ltd",
@@ -1490,7 +1581,8 @@
       "url": "https://ulutekpartnerim.com/firma/kul-elektronik-medikal-robotik-yapay-zeka-sistemleri-ltd",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "loomsoft",
@@ -1512,7 +1604,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "mahatron",
@@ -1524,7 +1617,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "mcc-tech",
@@ -1539,7 +1633,8 @@
       "url": "https://ulutekpartnerim.com/firma/mcc-tech",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "mct",
@@ -1551,7 +1646,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "mehmet-isik",
@@ -1573,7 +1669,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "merga-yazilim",
@@ -1585,7 +1682,8 @@
       "url": "https://ulutekpartnerim.com/firma/merga-yazilim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "metatek-yazilim-otomasyon-ve-bilisim-teknolojileri-sanve-ticltdsti",
@@ -1597,7 +1695,8 @@
       "url": "https://ulutekpartnerim.com/firma/metatek-yazilim-otomasyon-ve-bilisim-teknolojileri-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "mexus",
@@ -1609,7 +1708,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "millsaps",
@@ -1621,7 +1721,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "mk-research",
@@ -1646,7 +1747,8 @@
       "url": "https://ulutekpartnerim.com/firma/mnk-enerji",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "mobilteg",
@@ -1657,7 +1759,8 @@
       "url": "https://ulutekpartnerim.com/firma/mobilteg",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "modulo-enerji",
@@ -1669,7 +1772,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "monitor-digital-bilgisayar-ve-egitimi-elektronik-sanve-ticltdsti",
@@ -1682,7 +1786,8 @@
       "url": "https://ulutekpartnerim.com/firma/monitor-digital-bilgisayar-ve-egitimi-elektronik-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "mubitek",
@@ -1694,7 +1799,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "mygene",
@@ -1735,7 +1841,8 @@
       "url": "https://ulutekpartnerim.com/firma/nety-arge-elektronik-bilgisayar-yazilim-medya-kimya-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "nodworks-yazilim",
@@ -1747,7 +1854,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "unreachable"
     },
     {
       "slug": "nota-yazilim",
@@ -1759,7 +1867,8 @@
       "url": "https://ulutekpartnerim.com/firma/nota-yazilim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "nsoft-yazilim-teknolojileri",
@@ -1783,7 +1892,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "ocalis-muhendislik",
@@ -1795,7 +1905,8 @@
       "url": "https://ulutekpartnerim.com/firma/ocalis-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "odulus",
@@ -1817,7 +1928,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "optimore-arge",
@@ -1829,7 +1941,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "origintec-makina-ve-bilisim-teknolojileri-sanayi-ve-ticaret-limited-sirketi",
@@ -1841,7 +1954,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "orjin",
@@ -1856,7 +1970,8 @@
       "url": "https://ulutekpartnerim.com/firma/orjin",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "orynera-bilisim",
@@ -1868,7 +1983,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "oso-game-lab",
@@ -1890,7 +2006,8 @@
       "url": "https://ulutekpartnerim.com/firma/oxodes-teknoloji",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "oymak-group",
@@ -1912,7 +2029,8 @@
       "url": "https://ulutekpartnerim.com/firma/pardem-yazilim-bilisim-geri-donusum-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "parentlab",
@@ -1924,7 +2042,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "parola-bilgi-teknolojileri-ltdsti",
@@ -1939,7 +2058,8 @@
       "url": "https://ulutekpartnerim.com/firma/parola-bilgi-teknolojileri-ltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "pentestbx",
@@ -1961,7 +2081,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "performans-iletisim-ve-tek-hiz-ltd-sti",
@@ -1974,7 +2095,8 @@
       "url": "https://ulutekpartnerim.com/firma/performans-iletisim-ve-tek-hiz-ltd-sti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "perla-fruit",
@@ -1986,7 +2108,8 @@
       "url": "https://ulutekpartnerim.com/firma/perla-fruit",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "positive-design",
@@ -2015,7 +2138,8 @@
       "url": "https://ulutekpartnerim.com/firma/prestij-yazilim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "processtailor",
@@ -2040,7 +2164,8 @@
       "url": "https://ulutekpartnerim.com/firma/prodiz-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "prof-dr-ak-arge",
@@ -2062,7 +2187,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "readx-bilgi-teknolojileri",
@@ -2075,7 +2201,8 @@
       "url": "https://ulutekpartnerim.com/firma/readx-bilgi-teknolojileri",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "rede-arge-sanayi-ticaret-anonim-sirketi",
@@ -2087,7 +2214,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "remmsoft",
@@ -2102,7 +2230,8 @@
       "url": "https://ulutekpartnerim.com/firma/remmsoft",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "repg-enerji-sistemleri",
@@ -2117,7 +2246,8 @@
       "url": "https://ulutekpartnerim.com/firma/repg-enerji-sistemleri",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "researchia-teknoloji",
@@ -2149,7 +2279,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "ritos-teknoloji-ltd-sti",
@@ -2171,7 +2302,8 @@
       "url": "https://ulutekpartnerim.com/firma/rl-proje-destek",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "rovense-robotik",
@@ -2183,7 +2315,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "rsi-muhendislik",
@@ -2198,7 +2331,8 @@
       "url": "https://ulutekpartnerim.com/firma/rsi-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "s4con-teknoloji",
@@ -2220,7 +2354,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "sai-enerji-ltd-sti",
@@ -2231,7 +2366,8 @@
       "url": "https://ulutekpartnerim.com/firma/sai-enerji-ltd-sti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "samet-metin-karaman-150338200",
@@ -2243,7 +2379,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "sandtable-studio-oyun",
@@ -2254,7 +2391,8 @@
       "url": "https://ulutekpartnerim.com/firma/sandtable-studio-oyun",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "scitechsim",
@@ -2266,7 +2404,8 @@
       "url": "https://ulutekpartnerim.com/firma/scitechsim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "segula-technologies-turkey-muhendislik-anonim-sirketi",
@@ -2277,7 +2416,8 @@
       "url": "https://ulutekpartnerim.com/firma/segula-technologies-turkey-muhendislik-anonim-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "sepet-taxi",
@@ -2289,7 +2429,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "serim-yazilim-teknolojileri-limited-sirketi",
@@ -2304,7 +2445,8 @@
       "url": "https://ulutekpartnerim.com/firma/serim-yazilim-teknolojileri-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "sinirli-sorumlu-nilufer-tarimsal-kalkinma-kooperatifi",
@@ -2315,7 +2457,8 @@
       "url": "https://ulutekpartnerim.com/firma/sinirli-sorumlu-nilufer-tarimsal-kalkinma-kooperatifi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "sibernetik-yazilim",
@@ -2337,7 +2480,8 @@
       "url": "https://ulutekpartnerim.com/firma/siberson",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "sinwex-teknoloji",
@@ -2358,7 +2502,8 @@
       "url": "https://ulutekpartnerim.com/firma/sistematik-atolye-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "skaler-makine",
@@ -2369,7 +2514,8 @@
       "url": "https://ulutekpartnerim.com/firma/skaler-makine",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "smartover",
@@ -2384,7 +2530,8 @@
       "url": "https://ulutekpartnerim.com/firma/smartover",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "smarts-teknoloji",
@@ -2396,7 +2543,8 @@
       "url": "https://ulutekpartnerim.com/firma/smarts-teknoloji",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "sonofarma",
@@ -2408,7 +2556,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "sopyo",
@@ -2420,7 +2569,8 @@
       "url": "https://ulutekpartnerim.com/firma/sopyo",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "sorsware-bilisim",
@@ -2435,7 +2585,8 @@
       "url": "https://ulutekpartnerim.com/firma/sorsware-bilisim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "soyut-mekatronik",
@@ -2457,7 +2608,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "sps-test-sistemleri",
@@ -2469,7 +2621,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "step",
@@ -2511,7 +2664,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "takimform-metal-muhendislik",
@@ -2546,7 +2700,8 @@
       "url": "https://ulutekpartnerim.com/firma/tekno-tasarim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "teknomer",
@@ -2558,7 +2713,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "temas-ar-ge",
@@ -2569,7 +2725,8 @@
       "url": "https://ulutekpartnerim.com/firma/temas-ar-ge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "terapi-yazilim",
@@ -2580,7 +2737,8 @@
       "url": "https://ulutekpartnerim.com/firma/terapi-yazilim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "the-fabrika",
@@ -2603,7 +2761,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "tipplus-yazilim-ve-bilisim",
@@ -2614,7 +2773,8 @@
       "url": "https://ulutekpartnerim.com/firma/tipplus-yazilim-ve-bilisim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "tolary-yazilim-arge",
@@ -2625,7 +2785,8 @@
       "url": "https://ulutekpartnerim.com/firma/tolary-yazilim-arge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "trade-atlas-150339135",
@@ -2637,7 +2798,8 @@
       "url": "https://ulutekpartnerim.com/firma/trade-atlas-150339135",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "error"
     },
     {
       "slug": "trex-dijital-akilli-uretim-sistemleri-as",
@@ -2649,7 +2811,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "trinogate-teknoloji",
@@ -2671,7 +2834,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "tusas",
@@ -2683,7 +2847,8 @@
       "url": "https://ulutekpartnerim.com/firma/tusas",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "turker-yazilim-bilgi-sistemleri-ve-teknolojileri-mob-ith-ihr-paz-san-tic-ltd-sti",
@@ -2694,7 +2859,8 @@
       "url": "https://ulutekpartnerim.com/firma/turker-yazilim-bilgi-sistemleri-ve-teknolojileri-mob-ith-ihr-paz-san-tic-ltd-sti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "turkticaretnet-yazilim-hizmetleri-sanve-ticas",
@@ -2721,7 +2887,8 @@
       "url": "https://ulutekpartnerim.com/firma/uludag-bilisim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "uludag-cevre-tek-ar-ge-mer-ltd-sti",
@@ -2736,7 +2903,8 @@
       "url": "https://ulutekpartnerim.com/firma/uludag-cevre-tek-ar-ge-mer-ltd-sti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "uludag-universitesi-teknoloji-transfer-ofisi-tic-ve-san-as",
@@ -2749,7 +2917,8 @@
       "url": "https://ulutekpartnerim.com/firma/uludag-universitesi-teknoloji-transfer-ofisi-tic-ve-san-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "umak",
@@ -2761,7 +2930,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "ustunova-muhendislik-ve-arastirma-gelistirme-as",
@@ -2774,7 +2944,8 @@
       "url": "https://ulutekpartnerim.com/firma/ustunova-muhendislik-ve-arastirma-gelistirme-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "vander-kompozit-ve-deniz-araclari",
@@ -2787,7 +2958,8 @@
       "url": "https://ulutekpartnerim.com/firma/vander-kompozit-ve-deniz-araclari",
       "types": [
         "Kuluçka"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "vb-ap-bilisim",
@@ -2799,7 +2971,8 @@
       "url": "https://ulutekpartnerim.com/firma/vb-ap-bilisim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "vercial-oyun",
@@ -2811,7 +2984,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "vimansys-arge",
@@ -2824,7 +2998,8 @@
       "url": "https://ulutekpartnerim.com/firma/vimansys-arge",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "volt-flow-batarya",
@@ -2846,7 +3021,8 @@
       "url": "https://ulutekpartnerim.com/firma/vomsis-odeme-kurulusu-anonim-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "winter-yazilim",
@@ -2858,7 +3034,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     },
     {
       "slug": "wise-muhendislik",
@@ -2870,7 +3047,8 @@
       "url": "https://ulutekpartnerim.com/firma/wise-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "wiome-elektronik-150339182",
@@ -2882,7 +3060,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "yakamoz-yazilim",
@@ -2894,7 +3073,8 @@
       "url": "https://ulutekpartnerim.com/firma/yakamoz-yazilim",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "unreachable"
     },
     {
       "slug": "yaklasim-muhendislik-sanayi-ticaret-limited-sirketi",
@@ -2909,7 +3089,8 @@
       "url": "https://ulutekpartnerim.com/firma/yaklasim-muhendislik-sanayi-ticaret-limited-sirketi",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "yalin-bilisim-yazilim-danismanlik-hizmetleri-elektronik-sanve-ticltdsti",
@@ -2924,7 +3105,8 @@
       "url": "https://ulutekpartnerim.com/firma/yalin-bilisim-yazilim-danismanlik-hizmetleri-elektronik-sanve-ticltdsti",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "blocked"
     },
     {
       "slug": "yapisoft-yazilim-as",
@@ -2936,7 +3118,8 @@
       "types": [
         "Ar-Ge"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "ok"
     },
     {
       "slug": "yeditek-yeni-dijital-teknolojiler-as",
@@ -2948,7 +3131,8 @@
       "url": "https://ulutekpartnerim.com/firma/yeditek-yeni-dijital-teknolojiler-as",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "yestek",
@@ -3010,7 +3194,8 @@
       "url": "https://ulutekpartnerim.com/firma/zenoks-muhendislik",
       "types": [
         "Ar-Ge"
-      ]
+      ],
+      "frame": "ok"
     },
     {
       "slug": "zentech-yazilim",
@@ -3022,7 +3207,8 @@
       "types": [
         "Kuluçka"
       ],
-      "logoFromSite": true
+      "logoFromSite": true,
+      "frame": "blocked"
     }
   ]
 }

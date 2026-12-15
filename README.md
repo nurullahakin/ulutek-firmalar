@@ -25,6 +25,7 @@ Then open http://localhost:8000.
 
 - Search matches names, websites and descriptions, ignoring Turkish letters (`bilisim` finds `Bilişim`).
 - Filter by type (Ar-Ge / Kuluçka) and by missing info (no logo, no website, no description, no phone, logo found on the company site) to check data gaps.
+- Hover a card for a moment to preview the company's website. Sites that can't be embedded (blocked, unreachable, erroring) say why; the scraper checks this.
 - Click a card for the details. `#slug` in the URL opens that company directly.
 
 ## Screenshot

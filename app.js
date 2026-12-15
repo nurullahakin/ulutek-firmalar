@@ -1,7 +1,7 @@
 /**
  * @typedef {{ slug: string, name: string, logo: string | null, phone?: string, website?: string,
  *   address?: string, email?: string, founded?: string, contactPerson?: string, contactTitle?: string,
- *   about: string | null, url: string, types: string[] }} Company
+ *   about: string | null, url: string, types: string[], frame?: "ok" | "blocked" | "insecure" | "error" | "unreachable" }} Company
  */
 
 const TYPE_KEY = "firmalar.type";
@@ -298,6 +298,127 @@ document.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && !gapPanel.hidden) {
         toggleGapPanel(false);
         gapBtn.focus();
+    }
+});
+
+// Website preview on hover (only sites that allow being framed)
+const PREVIEW_DELAY = 700;
+const PREVIEW_W = 480;
+const PREVIEW_H = 320;
+const PREVIEW_SCALE = PREVIEW_W / 1280;
+const preview = $("preview");
+const PREVIEW_CLOSE_DELAY = 350;
+/** Why a site isn't shown in the preview, from the scraper's check. @type {Record<string, string>} */
+const FRAME_PROBLEMS = {
+    blocked: "Bu site, başka sayfaların içinde gösterilmeye izin vermiyor.",
+    insecure: "Bu site güvenli bağlantı (https) kullanmadığı için burada gösterilemiyor.",
+    error: "Bu site son taramada hata döndürdü.",
+    unreachable: "Bu site son taramada yanıt vermedi.",
+};
+/** Card whose preview is open. @type {Element | null} */
+let previewCard = null;
+let openTimer = 0;
+let closeTimer = 0;
+
+function hidePreview() {
+    clearTimeout(openTimer);
+    clearTimeout(closeTimer);
+    previewCard = null;
+    preview.hidden = true;
+    preview.querySelector(".preview-body")?.replaceChildren();
+}
+
+function scheduleClose() {
+    clearTimeout(closeTimer);
+    closeTimer = setTimeout(hidePreview, PREVIEW_CLOSE_DELAY);
+}
+
+/** @param {Element} card @param {Company} c */
+function showPreview(card, c) {
+    hidePreview();
+    previewCard = card;
+    const url = c.website ?? "";
+    const link = /** @type {HTMLAnchorElement} */ ($("preview-link"));
+    link.href = url;
+    link.innerHTML = `${esc(domain(url))} ${ICONS.external}`;
+    preview.classList.remove("loaded");
+
+    const body = /** @type {HTMLElement} */ (preview.querySelector(".preview-body"));
+    const problem = FRAME_PROBLEMS[c.frame ?? "ok"];
+    if (problem) {
+        body.innerHTML = `<div class="preview-msg"><p>${problem}</p>
+            <a class="btn" href="${esc(url)}" target="_blank" rel="noopener">Yeni sekmede aç ${ICONS.external}</a></div>`;
+    } else {
+        const frame = document.createElement("iframe");
+        frame.src = url;
+        frame.sandbox.add("allow-scripts", "allow-same-origin", "allow-forms", "allow-popups", "allow-popups-to-escape-sandbox");
+        frame.style.width = `${PREVIEW_W / PREVIEW_SCALE}px`;
+        frame.style.height = `${PREVIEW_H / PREVIEW_SCALE}px`;
+        frame.style.transform = `scale(${PREVIEW_SCALE})`;
+        frame.addEventListener("load", () => preview.classList.add("loaded"));
+        body.replaceChildren(frame);
+    }
+
+    const r = card.getBoundingClientRect();
+    const gap = 12;
+    const edge = 16;
+    let left = r.right + gap;
+    if (left + PREVIEW_W > innerWidth - edge) {
+        left = r.left - gap - PREVIEW_W;
+    }
+    left = Math.max(edge, left);
+    const height = PREVIEW_H + 32;
+    const top = Math.min(Math.max(edge, r.top), innerHeight - height - edge);
+    preview.style.left = `${left}px`;
+    preview.style.top = `${top}px`;
+    preview.hidden = false;
+}
+
+grid.addEventListener("pointerover", (e) => {
+    const card = /** @type {Element} */ (e.target).closest(".card");
+    if (e.pointerType !== "mouse" || !card) {
+        return;
+    }
+    if (card === previewCard) {
+        clearTimeout(closeTimer);
+        return;
+    }
+    // An open preview stays while the mouse crosses other cards on its way to it
+    clearTimeout(openTimer);
+    const c = companies.find((x) => `#${x.slug}` === card.getAttribute("href"));
+    if (c?.website && innerWidth >= 900) {
+        openTimer = setTimeout(() => showPreview(card, c), PREVIEW_DELAY);
+    }
+});
+grid.addEventListener("pointerout", (e) => {
+    const card = /** @type {Element} */ (e.target).closest(".card");
+    if (card && !card.contains(/** @type {Node} */ (e.relatedTarget))) {
+        clearTimeout(openTimer);
+        if (card === previewCard) {
+            scheduleClose();
+        }
+    }
+});
+preview.addEventListener("pointerenter", () => {
+    clearTimeout(closeTimer);
+    clearTimeout(openTimer);
+});
+preview.addEventListener("pointerleave", (e) => {
+    if (!previewCard?.contains(/** @type {Node} */ (e.relatedTarget))) {
+        scheduleClose();
+    }
+});
+grid.addEventListener("click", hidePreview);
+window.addEventListener("scroll", hidePreview, { passive: true });
+window.addEventListener("blur", () => {
+    // Clicking into the preview moves focus to its iframe; keep it open then
+    if (!preview.contains(document.activeElement)) {
+        hidePreview();
+    }
+});
+document.addEventListener("keydown", (e) => {
+    if (e.key === "Escape") {
+        hidePreview();
     }
 });
 

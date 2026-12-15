@@ -136,6 +136,31 @@ async function detail(slug) {
     };
 }
 
+/**
+ * Can the site be shown in an iframe on another (https) site?
+ * @param {string} url
+ * @returns {Promise<"ok" | "blocked" | "insecure" | "error" | "unreachable">}
+ */
+async function frameCheck(url) {
+    try {
+        const res = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (firmalar-scraper)" }, signal: AbortSignal.timeout(12000) });
+        await res.body?.cancel();
+        if (!res.ok) {
+            return "error";
+        }
+        if (!res.url.startsWith("https:")) {
+            return "insecure";
+        }
+        const ancestors = (res.headers.get("content-security-policy") ?? "").match(/frame-ancestors([^;]*)/i);
+        if (res.headers.get("x-frame-options") || (ancestors && !/(^|\s)\*(\s|$)/.test(ancestors[1]))) {
+            return "blocked";
+        }
+        return "ok";
+    } catch {
+        return "unreachable";
+    }
+}
+
 /** @template T, R @param {T[]} items @param {(item: T) => Promise<R>} fn */
 async function pool(items, fn) {
     const results = new Array(items.length);
@@ -172,6 +197,11 @@ console.log(`${slugs.length} companies, fetching profiles…`);
 const companies = await pool(slugs, async (slug) => ({ ...(await detail(slug)), types: typesBySlug.get(slug) }));
 companies.sort((a, b) => a.name.localeCompare(b.name, "tr"));
 await fillLogos(companies);
+
+console.log("checking which websites can be previewed…");
+await pool(companies.filter((c) => c.website), async (c) => {
+    c.frame = await frameCheck(c.website);
+});
 
 await mkdir(new URL("./data/", import.meta.url), { recursive: true });
 await writeFile(OUT, JSON.stringify({ scrapedAt: new Date().toISOString(), source: `${BASE}/firmalar`, companies }, null, 2) + "\n");
