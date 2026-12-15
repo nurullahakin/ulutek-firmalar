@@ -285,9 +285,13 @@ button {
 }
 
 /* Grid */
+main.wrap {
+    padding-bottom: calc(5vh + 2rem);
+}
+
 .grid {
     list-style: none;
-    margin: 0 0 48px;
+    margin: 0;
     padding: 0;
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
