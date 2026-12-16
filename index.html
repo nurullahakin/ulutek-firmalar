@@ -63,9 +63,17 @@
     </div>
 
     <dialog id="dlg">
-        <button class="close" id="close" aria-label="Kapat" data-tip="Kapat (Esc)">
-            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
-        </button>
+        <div class="d-tools">
+            <button id="prev" aria-label="Önceki" data-tip="Önceki (←)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 6-6 6 6 6"/></svg>
+            </button>
+            <button id="next" aria-label="Sonraki" data-tip="Sonraki (→)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 6 6 6-6 6"/></svg>
+            </button>
+            <button id="close" aria-label="Kapat" data-tip="Kapat (Esc)">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>
+            </button>
+        </div>
         <div id="detail" tabindex="-1" autofocus></div>
     </dialog>
 </body>

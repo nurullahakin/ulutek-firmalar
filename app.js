@@ -261,6 +261,7 @@ function syncHash() {
     const c = companies.find((x) => x.slug === slug);
     if (c) {
         renderDetail(c);
+        updateNav();
         if (!dlg.open) {
             dlg.showModal();
         }
@@ -268,6 +269,37 @@ function syncHash() {
         dlg.close();
     }
 }
+
+// Previous / next company in the current (filtered) list: ‹ › buttons and ← / → keys
+function neighbours() {
+    const slugs = [...grid.querySelectorAll(".card")].map((a) => (a.getAttribute("href") ?? "").slice(1));
+    const i = slugs.indexOf(decodeURIComponent(location.hash.slice(1)));
+    return i < 0 ? [undefined, undefined] : [slugs[i - 1], slugs[i + 1]];
+}
+
+/** @param {-1 | 1} dir */
+function step(dir) {
+    const next = neighbours()[dir < 0 ? 0 : 1];
+    if (next) {
+        history.replaceState(null, "", `#${next}`); // no history entry per company
+        syncHash();
+    }
+}
+
+function updateNav() {
+    const [prev, next] = neighbours();
+    /** @type {HTMLButtonElement} */ ($("prev")).disabled = !prev;
+    /** @type {HTMLButtonElement} */ ($("next")).disabled = !next;
+}
+
+$("prev").addEventListener("click", () => step(-1));
+$("next").addEventListener("click", () => step(1));
+dlg.addEventListener("keydown", (e) => {
+    if (e.key === "ArrowLeft" || e.key === "ArrowRight") {
+        e.preventDefault();
+        step(e.key === "ArrowRight" ? 1 : -1);
+    }
+});
 
 dlg.addEventListener("close", () => {
     if (location.hash) {

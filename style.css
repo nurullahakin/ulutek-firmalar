@@ -588,32 +588,42 @@ dialog::backdrop {
     background: rgb(15 20 30 / .5);
 }
 
-.close {
+.d-tools {
     position: absolute;
     top: 14px;
     right: 14px;
+    z-index: 1;
+    display: flex;
+    gap: 2px;
+}
+
+.d-tools button {
     display: grid;
     place-items: center;
     width: 38px;
     height: 38px;
     border: 0;
-    z-index: 1;
     border-radius: 10px;
-    background: var(--surface);
+    background: none;
     color: var(--muted);
     cursor: pointer;
 }
 
-.close:hover {
+.d-tools button:hover:not(:disabled) {
     background: var(--bg);
     color: var(--text);
+}
+
+.d-tools button:disabled {
+    opacity: .3;
+    cursor: default;
 }
 
 .d-head {
     display: flex;
     align-items: center;
     gap: 20px;
-    padding-right: 40px;
+    padding-right: 116px;
 }
 
 dialog[open] {
