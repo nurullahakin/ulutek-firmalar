@@ -3,11 +3,32 @@ import { delegate } from "https://esm.sh/tippy.js@6.3.7";
 /**
  * @typedef {{ slug: string, name: string, logo: string | null, phone?: string, website?: string,
  *   address?: string, email?: string, founded?: string, contactPerson?: string, contactTitle?: string,
- *   about: string | null, url: string, types: string[], siteDescription?: string, frame?: "ok" | "blocked" | "insecure" | "error" | "unreachable" }} Company
+ *   about: string | null, url: string, types: string[], siteDescription?: string, frame?: "ok" | "blocked" | "insecure" | "error" | "unreachable",
+ *   sectors: string[] }} Company
  */
 
 const TYPE_KEY = "firmalar.type";
 const GAP_KEY = "firmalar.gaps";
+const SECTOR_KEY = "firmalar.sectors";
+
+/** Sector keys used in data/sectors.json, in menu order. Firms not in that file are "diger". */
+const SECTORS = {
+    yazilim: "Yazılım",
+    ai: "Yapay zeka",
+    siber: "Siber güvenlik",
+    oyun: "Oyun",
+    elektronik: "Elektronik",
+    makine: "Makine / Otomasyon",
+    otomotiv: "Otomotiv",
+    savunma: "Savunma / Havacılık",
+    saglik: "Sağlık / Medikal",
+    kimya: "Kimya / Malzeme",
+    enerji: "Enerji / Çevre",
+    gida: "Gıda / Tarım",
+    tekstil: "Tekstil",
+    egitim: "Eğitim / Danışmanlık",
+    diger: "Diğer",
+};
 
 /** Data checks, for finding companies with incomplete info. @type {Record<string, [string, (c: Company) => boolean]>} */
 const GAPS = {
@@ -92,6 +113,11 @@ function badges(types) {
     return types.map((t) => `<span class="badge ${t === "Ar-Ge" ? "arge" : "kulucka"}">${esc(t)}</span>`).join("");
 }
 
+/** @param {string[]} sectors */
+function sectorBadges(sectors) {
+    return sectors.map((k) => `<span class="badge sector">${esc(SECTORS[k])}</span>`).join("");
+}
+
 /** Logo src -> is it mostly white on transparent? Only same-origin logos can be read. @type {Map<string, boolean>} */
 const lightLogos = new Map();
 const probe = document.createElement("canvas").getContext("2d", { willReadFrequently: true });
@@ -155,41 +181,88 @@ if (!TYPES.includes(type)) {
     type = "Tümü";
 }
 
-/** Checked data checks; a company must pass all of them. @type {string[]} */
-let gaps = [];
-try {
-    gaps = JSON.parse(localStorage.getItem(GAP_KEY) ?? "[]").filter((/** @type {string} */ k) => k in GAPS);
-} catch {
-    gaps = [];
+/**
+ * Checkbox dropdown: a button that shows the choice and a panel of options with counts.
+ * Remembers the checked keys.
+ * @param {string} id  root element, with .gap-btn, .gap-label and .gap-panel inside
+ * @param {string} storageKey
+ * @param {Record<string, string>} labels  key -> option label, in menu order
+ * @param {string} title  button text when nothing is checked
+ * @param {(n: number) => string} many  button text when several are checked
+ */
+function checkDropdown(id, storageKey, labels, title, many) {
+    const root = $(id);
+    const btn = /** @type {HTMLElement} */ (root.querySelector(".gap-btn"));
+    const panel = /** @type {HTMLElement} */ (root.querySelector(".gap-panel"));
+    /** @type {string[]} */
+    let checked = [];
+    try {
+        checked = JSON.parse(localStorage.getItem(storageKey) ?? "[]").filter((/** @type {string} */ k) => k in labels);
+    } catch {
+        checked = [];
+    }
+
+    function updateButton() {
+        btn.classList.toggle("on", checked.length > 0);
+        /** @type {HTMLElement} */ (root.querySelector(".gap-label")).textContent =
+            checked.length === 0 ? title : checked.length === 1 ? labels[checked[0]] : many(checked.length);
+    }
+
+    /** @param {boolean} open */
+    function toggle(open) {
+        panel.hidden = !open;
+        btn.setAttribute("aria-expanded", String(open));
+    }
+
+    btn.addEventListener("click", () => toggle(panel.hidden));
+    panel.addEventListener("change", () => {
+        checked = [...panel.querySelectorAll("input:checked")].map((el) => /** @type {HTMLInputElement} */ (el).value);
+        localStorage.setItem(storageKey, JSON.stringify(checked));
+        updateButton();
+        render();
+    });
+    document.addEventListener("click", (e) => {
+        if (!panel.hidden && !root.contains(/** @type {Node} */ (e.target))) {
+            toggle(false);
+        }
+    });
+    document.addEventListener("keydown", (e) => {
+        if (e.key === "Escape" && !panel.hidden) {
+            toggle(false);
+            btn.focus();
+        }
+    });
+
+    return {
+        get checked() {
+            return checked;
+        },
+        set checked(keys) {
+            checked = keys;
+        },
+        /** @param {(key: string) => number} count */
+        render(count) {
+            panel.innerHTML = Object.entries(labels).map(([key, label]) => `
+                <label><input type="checkbox" value="${key}"${checked.includes(key) ? " checked" : ""}>
+                <span>${esc(label)}</span><span class="n">${count(key)}</span></label>`).join("");
+            updateButton();
+        },
+    };
 }
+
+/** Data checks; a company must pass all checked ones. */
+const gaps = checkDropdown("gaps", GAP_KEY, Object.fromEntries(Object.entries(GAPS).map(([k, [label]]) => [k, label])),
+    "Filtreler", (n) => `${n} filtre`);
 const old = localStorage.getItem("firmalar.gap"); // single-choice version
 if (old) {
-    if (old in GAPS && !gaps.length) {
-        gaps = [old];
-        localStorage.setItem(GAP_KEY, JSON.stringify(gaps));
+    if (old in GAPS && !gaps.checked.length) {
+        gaps.checked = [old];
+        localStorage.setItem(GAP_KEY, JSON.stringify([old]));
     }
     localStorage.removeItem("firmalar.gap");
 }
-const gapBtn = $("gap-btn");
-const gapPanel = $("gap-panel");
-
-function renderGaps() {
-    gapPanel.innerHTML = Object.entries(GAPS).map(([key, [label, test]]) => `
-        <label><input type="checkbox" value="${key}"${gaps.includes(key) ? " checked" : ""}>
-        <span>${label}</span><span class="n">${companies.filter(test).length}</span></label>`).join("");
-    updateGapButton();
-}
-
-function updateGapButton() {
-    gapBtn.classList.toggle("on", gaps.length > 0);
-    $("gap-label").textContent = gaps.length === 0 ? "Filtreler" : gaps.length === 1 ? GAPS[gaps[0]][0] : `${gaps.length} filtre`;
-}
-
-/** @param {boolean} open */
-function toggleGapPanel(open) {
-    gapPanel.hidden = !open;
-    gapBtn.setAttribute("aria-expanded", String(open));
-}
+/** Sectors; a company must be in one of the checked ones. */
+const sectors = checkDropdown("sectors", SECTOR_KEY, SECTORS, "Sektör", (n) => `${n} sektör`);
 
 function renderTypes() {
     $("types").innerHTML = TYPES.map((t) => {
@@ -201,7 +274,10 @@ function renderTypes() {
 function render() {
     const terms = norm(q.value).split(/\s+/).filter(Boolean);
     const list = companies.filter((c, i) =>
-        (type === "Tümü" || c.types.includes(type)) && gaps.every((k) => GAPS[k][1](c)) && terms.every((t) => haystack[i].includes(t)));
+        (type === "Tümü" || c.types.includes(type))
+        && gaps.checked.every((k) => GAPS[k][1](c))
+        && (sectors.checked.length === 0 || c.sectors.some((k) => sectors.checked.includes(k)))
+        && terms.every((t) => haystack[i].includes(t)));
 
     grid.innerHTML = list.map((c) => `
         <li>
@@ -210,7 +286,7 @@ function render() {
                 <div class="body">
                     <h2>${esc(c.name)}</h2>
                     <div class="sub">
-                        ${badges(c.types)}
+                        ${badges(c.types)}${sectorBadges(c.sectors.slice(0, 1))}
                         ${c.website ? `<span class="site">${esc(domain(c.website))}</span>` : ""}
                     </div>
                 </div>
@@ -249,7 +325,7 @@ function renderDetail(c) {
             <div class="logo">${logoHtml(c)}</div>
             <div>
                 <h2>${esc(c.name)} <a class="icon-btn web-search" href="https://www.google.com/search?q=${encodeURIComponent(c.name)}" target="_blank" rel="noopener" aria-label="Google'da ara">${ICONS.search}</a></h2>
-                <div class="sub">${badges(c.types)}<a class="source" href="${esc(c.url)}" target="_blank" rel="noopener">Ulutek Partnerim profili ${ICONS.external}</a></div>
+                <div class="sub">${badges(c.types)}${sectorBadges(c.sectors)}<a class="source" href="${esc(c.url)}" target="_blank" rel="noopener">Ulutek Partnerim profili ${ICONS.external}</a></div>
             </div>
         </div>
         ${rows.length ? `<ul class="facts">${rows.map(([icon, html]) => `<li>${ICONS[icon]}<span>${html}</span></li>`).join("")}</ul>` : ""}
@@ -330,24 +406,6 @@ q.addEventListener("keydown", (e) => {
     if (e.key === "Escape" && q.value) {
         q.value = "";
         render();
-    }
-});
-gapBtn.addEventListener("click", () => toggleGapPanel(gapPanel.hidden));
-gapPanel.addEventListener("change", () => {
-    gaps = [...gapPanel.querySelectorAll("input:checked")].map((el) => /** @type {HTMLInputElement} */ (el).value);
-    localStorage.setItem(GAP_KEY, JSON.stringify(gaps));
-    updateGapButton();
-    render();
-});
-document.addEventListener("click", (e) => {
-    if (!gapPanel.hidden && !$("gaps").contains(/** @type {Node} */ (e.target))) {
-        toggleGapPanel(false);
-    }
-});
-document.addEventListener("keydown", (e) => {
-    if (e.key === "Escape" && !gapPanel.hidden) {
-        toggleGapPanel(false);
-        gapBtn.focus();
     }
 });
 
@@ -546,14 +604,24 @@ $("types").addEventListener("click", (e) => {
 });
 
 try {
-    const res = await fetch("data/firmalar.json", { cache: "no-cache" });
-    const data = await res.json();
+    const [data, sectorMap] = await Promise.all(["data/firmalar.json", "data/sectors.json"].map(async (url) => {
+        const res = await fetch(url, { cache: "no-cache" });
+        return res.json();
+    }));
     companies = data.companies;
-    haystack = companies.map((c) => norm([c.name, c.website ?? "", c.about ?? "", c.contactPerson ?? ""].join(" ")));
+    for (const c of companies) {
+        c.sectors = (sectorMap[c.slug] ?? []).filter((/** @type {string} */ k) => k in SECTORS);
+        if (!c.sectors.length) {
+            c.sectors = ["diger"];
+        }
+    }
+    haystack = companies.map((c) => norm([c.name, c.website ?? "", c.about ?? "", c.contactPerson ?? "",
+        ...c.sectors.map((k) => SECTORS[k])].join(" ")));
     const date = new Date(data.scrapedAt).toLocaleDateString("tr-TR", { day: "numeric", month: "long", year: "numeric" });
     $("meta").innerHTML = `Kaynak: <a href="${esc(data.source)}" target="_blank" rel="noopener">ulutekpartnerim.com</a> · Güncelleme: ${date}`;
     renderTypes();
-    renderGaps();
+    gaps.render((k) => companies.filter(GAPS[k][1]).length);
+    sectors.render((k) => companies.filter((c) => c.sectors.includes(k)).length);
     render();
     syncHash();
 } catch (err) {

@@ -1,0 +1,761 @@
+{
+ "3e-arastirma-gelistirme": [
+  "ai"
+ ],
+ "3m-havacilik": [
+  "savunma"
+ ],
+ "act-otomotiv": [
+  "otomotiv",
+  "makine"
+ ],
+ "ait": [
+  "tekstil",
+  "makine"
+ ],
+ "ableup-bilisim-ve-teknoloji-ltd-sti": [
+  "egitim",
+  "yazilim"
+ ],
+ "adeko-grup": [
+  "yazilim"
+ ],
+ "agno-bilisim-ve-yazilim-teknolojileri": [
+  "yazilim",
+  "savunma"
+ ],
+ "akista-yazilim-limited-sirketi": [
+  "yazilim"
+ ],
+ "akyildiz-arastirma-ve-gelistirme-teknolojileri-sanayi-ticaret-as": [
+  "kimya"
+ ],
+ "alfa-robot-ve-bilisim": [
+  "makine"
+ ],
+ "alpmac-takim-tezgahlari-makine-san-ve-tic-as": [
+  "makine"
+ ],
+ "analitik-yazilim-donanim-bilisim-hizmetleri-sanve-ticltdsti": [
+  "yazilim"
+ ],
+ "apra": [
+  "egitim"
+ ],
+ "arden-bilgi-teknolojileri": [
+  "yazilim"
+ ],
+ "ardimer": [
+  "egitim",
+  "yazilim"
+ ],
+ "arms-yazilim-muhendislik-danismanlik-limited-sirketi": [
+  "yazilim",
+  "otomotiv"
+ ],
+ "asaf-gunay-assa-yazilim-ve-danismanlik": [
+  "yazilim"
+ ],
+ "aslah-yapay-zeka": [
+  "ai",
+  "yazilim"
+ ],
+ "astramio-bilisim": [
+  "yazilim"
+ ],
+ "aura-surdurulebilir-kimya-egitim-danismanlik-analiz-arge-ithalat-ihracat-sanayi-ve-ticaret-limited-sirketi": [
+  "kimya",
+  "egitim"
+ ],
+ "avrotas-muhendislik": [
+  "otomotiv"
+ ],
+ "ayen-yazilim-ve-bilgi-sistemleri": [
+  "yazilim"
+ ],
+ "b16-muhendislik": [
+  "otomotiv"
+ ],
+ "bambu-games": [
+  "oyun",
+  "elektronik"
+ ],
+ "belsis": [
+  "yazilim"
+ ],
+ "bersy-elektronik": [
+  "elektronik"
+ ],
+ "bilbordia": [
+  "yazilim"
+ ],
+ "biodnatech": [
+  "saglik"
+ ],
+ "bi7tech-ilac-tibbi-cihazlar-ve-saglik-hizmetleri-sanayi-ve-ticaret-anonim-sirketi": [
+  "saglik"
+ ],
+ "biliq-yazilim": [
+  "yazilim"
+ ],
+ "biorobotec": [
+  "makine",
+  "ai"
+ ],
+ "biteg-yazilim-ve-danismanlik-ltdsti": [
+  "yazilim"
+ ],
+ "bizpark-bilisim-sanayi-ve-ticaret-limited-sirketi": [
+  "yazilim"
+ ],
+ "blf-optik": [
+  "elektronik"
+ ],
+ "bloomera-teknoloji": [
+  "gida",
+  "elektronik"
+ ],
+ "boryum-nano-teknoloji": [
+  "kimya"
+ ],
+ "bren-ileri-teknoloji-enerji-as": [
+  "enerji"
+ ],
+ "civan-aricilik-bursa": [
+  "gida"
+ ],
+ "cmd-market": [
+  "yazilim"
+ ],
+ "codebefore-bilisim": [
+  "yazilim"
+ ],
+ "codexper-teknoloji-as": [
+  "ai",
+  "yazilim"
+ ],
+ "coslat-siber-guvenlik": [
+  "siber"
+ ],
+ "cross4cloud": [
+  "yazilim"
+ ],
+ "dampss-software": [
+  "yazilim"
+ ],
+ "daiichi-elektronik": [
+  "otomotiv",
+  "elektronik"
+ ],
+ "daka-muhendislik-015751425": [
+  "makine"
+ ],
+ "danisman-bilgisayar-ltdsti": [
+  "yazilim"
+ ],
+ "datacalyx": [
+  "yazilim",
+  "ai"
+ ],
+ "dc-nextgen": [
+  "ai"
+ ],
+ "deka-arge-danismanlik-hizmetleri-santicltdsti": [
+  "saglik"
+ ],
+ "delfa-muhendislik": [
+  "makine"
+ ],
+ "demirel-robotik": [
+  "makine"
+ ],
+ "dengage": [
+  "yazilim"
+ ],
+ "devin-akademi": [
+  "egitim"
+ ],
+ "dialog-sistem": [
+  "yazilim"
+ ],
+ "digitheta-yazilim-ve-danismanlik-as": [
+  "yazilim"
+ ],
+ "dms-yazilim-gelistirme": [
+  "yazilim"
+ ],
+ "docode": [
+  "yazilim"
+ ],
+ "dogaustu-egitim-ve-danismanlik-bestami-bugra-ulger": [
+  "egitim"
+ ],
+ "dr-doven-muhendislik-ve-teknoloji-as": [
+  "yazilim"
+ ],
+ "dta-muhendislik": [
+  "otomotiv",
+  "savunma"
+ ],
+ "duygu-dostu-emotion-coaching": [
+  "egitim"
+ ],
+ "ebtm-endustriyel-bilgi-teknolojileri": [
+  "yazilim"
+ ],
+ "ecd-yazilim-ve-bilisim-teknolojileri-as": [
+  "yazilim",
+  "saglik"
+ ],
+ "ed-games": [
+  "oyun",
+  "yazilim"
+ ],
+ "egt-kontrol": [
+  "ai"
+ ],
+ "element-bilgisayar": [
+  "yazilim"
+ ],
+ "elif-egen-adi-ortakligi": [
+  "yazilim"
+ ],
+ "elmaksan-elektronik": [
+  "elektronik"
+ ],
+ "emartek-endustriyel": [
+  "makine",
+  "tekstil"
+ ],
+ "emayer-makine": [
+  "makine",
+  "ai"
+ ],
+ "emea-teknoloji": [
+  "makine"
+ ],
+ "emediquality-telesaglik": [
+  "saglik",
+  "ai"
+ ],
+ "emisyo": [
+  "enerji",
+  "yazilim"
+ ],
+ "emobino-muhendislik": [
+  "enerji",
+  "otomotiv"
+ ],
+ "envora-ar-ge-muhendislik-as": [
+  "enerji"
+ ],
+ "everphase-bilisim": [
+  "ai"
+ ],
+ "fcb-arge": [
+  "makine"
+ ],
+ "fcm-mobility-elektronik-as": [
+  "otomotiv",
+  "elektronik"
+ ],
+ "ferkan-yedek-parca": [
+  "otomotiv",
+  "kimya"
+ ],
+ "fev-turkiye": [
+  "otomotiv"
+ ],
+ "fizibil-muhendislik-yazilim": [
+  "yazilim",
+  "enerji"
+ ],
+ "fladriw-bilisim": [
+  "elektronik",
+  "savunma"
+ ],
+ "gani-otomasyon": [
+  "makine",
+  "elektronik"
+ ],
+ "ganime-ada-koruyucu": [
+  "egitim",
+  "yazilim"
+ ],
+ "gk-cevre-cozumleri": [
+  "enerji"
+ ],
+ "goya-ar-ge": [
+  "egitim"
+ ],
+ "gorsentam": [
+  "gida",
+  "ai"
+ ],
+ "gurmehub": [
+  "yazilim"
+ ],
+ "guncel-arge": [
+  "yazilim"
+ ],
+ "halmes-web-projeleri-yatirim-sanayi-ve-ticaret-anonim-sirketi": [
+  "yazilim"
+ ],
+ "helospv": [
+  "enerji"
+ ],
+ "hendes-arge": [
+  "makine",
+  "egitim"
+ ],
+ "hidrometa-hidrolik-sistemler-ve-mekatronik-tasarim-sanve-ticltdsti": [
+  "makine"
+ ],
+ "hipotenus-elektronik-ticaret-ve-yazilim-teknolojileri-as": [
+  "yazilim"
+ ],
+ "hisartech-yazilim": [
+  "yazilim",
+  "ai"
+ ],
+ "ig-yazilim-150336112": [
+  "yazilim",
+  "tekstil"
+ ],
+ "icarbon-kimya-arge-muhendislik-sanayi-ve-ticaret-limited-sirketi": [
+  "kimya",
+  "enerji"
+ ],
+ "infinityq": [
+  "ai"
+ ],
+ "intex-cosulting": [
+  "yazilim",
+  "tekstil"
+ ],
+ "ithinka-inovasyon": [
+  "elektronik"
+ ],
+ "ithinka-uzay-havacilik": [
+  "savunma"
+ ],
+ "ithinka-yazilim": [
+  "yazilim"
+ ],
+ "ibrahim-hakan-dedeoglu-qualitysoft-yazilim-150336159": [
+  "yazilim"
+ ],
+ "iletisim-yazilim": [
+  "yazilim"
+ ],
+ "inovaser-yazilim-danismanlik-limited-sirketi": [
+  "egitim"
+ ],
+ "inovasyon-yazilim": [
+  "yazilim"
+ ],
+ "kalen-inovasyon-proje-danismanlik-san-tic-ltd-sti": [
+  "egitim"
+ ],
+ "kbt-bilisim": [
+  "yazilim"
+ ],
+ "ke-muhendislik": [
+  "savunma",
+  "otomotiv"
+ ],
+ "kesif-akilli-teknolojiler": [
+  "makine",
+  "savunma"
+ ],
+ "kmz-enerji-ve-muhendislik-santicltdsti": [
+  "enerji"
+ ],
+ "kolay-siparis": [
+  "yazilim"
+ ],
+ "kolektif360": [
+  "egitim"
+ ],
+ "kozakod": [
+  "yazilim"
+ ],
+ "kudem-makina-san-ve-tic-as": [
+  "makine",
+  "otomotiv"
+ ],
+ "kul-elektronik": [
+  "elektronik"
+ ],
+ "kul-elektronik-medikal-robotik-yapay-zeka-sistemleri-ltd": [
+  "elektronik",
+  "saglik"
+ ],
+ "loomsoft": [
+  "yazilim"
+ ],
+ "mahatron": [
+  "elektronik",
+  "enerji"
+ ],
+ "mcc-tech": [
+  "egitim"
+ ],
+ "mct": [
+  "makine",
+  "savunma"
+ ],
+ "meo-teknoloji": [
+  "yazilim"
+ ],
+ "merga-yazilim": [
+  "yazilim"
+ ],
+ "metatek-yazilim-otomasyon-ve-bilisim-teknolojileri-sanve-ticltdsti": [
+  "yazilim"
+ ],
+ "mexus": [
+  "makine"
+ ],
+ "millsaps": [
+  "makine",
+  "yazilim"
+ ],
+ "mnk-enerji": [
+  "enerji",
+  "makine"
+ ],
+ "mobilteg": [
+  "yazilim"
+ ],
+ "modulo-enerji": [
+  "enerji",
+  "yazilim"
+ ],
+ "monitor-digital-bilgisayar-ve-egitimi-elektronik-sanve-ticltdsti": [
+  "yazilim",
+  "tekstil"
+ ],
+ "mubitek": [
+  "otomotiv",
+  "makine"
+ ],
+ "mygene": [
+  "saglik"
+ ],
+ "neo-hijyen-ambalaj-gida-danismanlik-sanayi-ve-ticaret-limited-sirketi": [
+  "gida"
+ ],
+ "neks-cevre-teknolojileri": [
+  "enerji"
+ ],
+ "nety-arge-elektronik-bilgisayar-yazilim-medya-kimya-sanve-ticltdsti": [
+  "elektronik",
+  "yazilim"
+ ],
+ "nodworks-yazilim": [
+  "yazilim"
+ ],
+ "nota-yazilim": [
+  "yazilim"
+ ],
+ "nsoft-yazilim-teknolojileri": [
+  "yazilim"
+ ],
+ "nstech": [
+  "makine"
+ ],
+ "ocalis-muhendislik": [
+  "saglik",
+  "makine"
+ ],
+ "optam-teknoloji": [
+  "yazilim"
+ ],
+ "optimore-arge": [
+  "yazilim",
+  "makine"
+ ],
+ "origintec-makina-ve-bilisim-teknolojileri-sanayi-ve-ticaret-limited-sirketi": [
+  "elektronik"
+ ],
+ "orjin": [
+  "yazilim"
+ ],
+ "orynera-bilisim": [
+  "yazilim",
+  "egitim"
+ ],
+ "oso-game-lab": [
+  "oyun",
+  "yazilim"
+ ],
+ "oxodes-teknoloji": [
+  "makine",
+  "ai"
+ ],
+ "oymak-group": [
+  "yazilim"
+ ],
+ "pardem-yazilim-bilisim-geri-donusum-sanve-ticltdsti": [
+  "yazilim"
+ ],
+ "parentlab": [
+  "egitim"
+ ],
+ "parola-bilgi-teknolojileri-ltdsti": [
+  "yazilim"
+ ],
+ "pentestbx": [
+  "siber"
+ ],
+ "pera-it-013300601": [
+  "yazilim"
+ ],
+ "performans-iletisim-ve-tek-hiz-ltd-sti": [
+  "yazilim"
+ ],
+ "perla-fruit": [
+  "gida"
+ ],
+ "positive-design": [
+  "egitim"
+ ],
+ "prestij-yazilim": [
+  "yazilim",
+  "saglik"
+ ],
+ "processtailor": [
+  "yazilim"
+ ],
+ "prodiz-muhendislik": [
+  "otomotiv"
+ ],
+ "puki-teknoloji": [
+  "siber",
+  "yazilim"
+ ],
+ "readx-bilgi-teknolojileri": [
+  "yazilim"
+ ],
+ "rede-arge-sanayi-ticaret-anonim-sirketi": [
+  "savunma",
+  "elektronik"
+ ],
+ "remmsoft": [
+  "yazilim"
+ ],
+ "repg-enerji-sistemleri": [
+  "enerji"
+ ],
+ "revego-cevresel-cozumler": [
+  "enerji"
+ ],
+ "ristech-yazilim": [
+  "yazilim"
+ ],
+ "rovense-robotik": [
+  "makine"
+ ],
+ "rsi-muhendislik": [
+  "savunma",
+  "makine"
+ ],
+ "saintadviser": [
+  "egitim"
+ ],
+ "sai-enerji-ltd-sti": [
+  "enerji"
+ ],
+ "samet-metin-karaman-150338200": [
+  "yazilim",
+  "ai"
+ ],
+ "sandtable-studio-oyun": [
+  "oyun",
+  "yazilim"
+ ],
+ "scitechsim": [
+  "egitim",
+  "yazilim"
+ ],
+ "segula-technologies-turkey-muhendislik-anonim-sirketi": [
+  "otomotiv"
+ ],
+ "sepet-taxi": [
+  "yazilim"
+ ],
+ "serim-yazilim-teknolojileri-limited-sirketi": [
+  "yazilim"
+ ],
+ "sinirli-sorumlu-nilufer-tarimsal-kalkinma-kooperatifi": [
+  "gida"
+ ],
+ "sibernetik-yazilim": [
+  "yazilim"
+ ],
+ "siberson": [
+  "siber"
+ ],
+ "skaler-makine": [
+  "makine"
+ ],
+ "smartover": [
+  "yazilim"
+ ],
+ "smarts-teknoloji": [
+  "yazilim"
+ ],
+ "sonofarma": [
+  "kimya",
+  "saglik"
+ ],
+ "sopyo": [
+  "yazilim"
+ ],
+ "sorsware-bilisim": [
+  "yazilim"
+ ],
+ "soyut-mekatronik": [
+  "makine"
+ ],
+ "spikedge-yazilim": [
+  "yazilim",
+  "elektronik"
+ ],
+ "sps-test-sistemleri": [
+  "elektronik"
+ ],
+ "sysmond-yazilim": [
+  "yazilim"
+ ],
+ "soyka-elektronik": [
+  "elektronik"
+ ],
+ "takalike-teknoloji": [
+  "yazilim"
+ ],
+ "takimform-metal-muhendislik": [
+  "makine"
+ ],
+ "tasit-dinamigi-kontrol-teknolojileri-anonim-sirketi": [
+  "otomotiv"
+ ],
+ "tekno-tasarim": [
+  "makine"
+ ],
+ "teknomer": [
+  "yazilim"
+ ],
+ "temas-ar-ge": [
+  "egitim",
+  "makine"
+ ],
+ "terapi-yazilim": [
+  "yazilim"
+ ],
+ "the-fabrika": [
+  "yazilim"
+ ],
+ "theadx": [
+  "yazilim"
+ ],
+ "tipplus-yazilim-ve-bilisim": [
+  "yazilim",
+  "saglik"
+ ],
+ "tolary-yazilim-arge": [
+  "yazilim"
+ ],
+ "trade-atlas-150339135": [
+  "yazilim"
+ ],
+ "trex-dijital-akilli-uretim-sistemleri-as": [
+  "yazilim"
+ ],
+ "turkpin": [
+  "yazilim"
+ ],
+ "tusas": [
+  "savunma"
+ ],
+ "turker-yazilim-bilgi-sistemleri-ve-teknolojileri-mob-ith-ihr-paz-san-tic-ltd-sti": [
+  "yazilim"
+ ],
+ "turkticaretnet-yazilim-hizmetleri-sanve-ticas": [
+  "yazilim"
+ ],
+ "uludag-bilisim": [
+  "yazilim",
+  "saglik"
+ ],
+ "uludag-cevre-tek-ar-ge-mer-ltd-sti": [
+  "enerji"
+ ],
+ "uludag-universitesi-teknoloji-transfer-ofisi-tic-ve-san-as": [
+  "egitim"
+ ],
+ "umak": [
+  "elektronik",
+  "makine"
+ ],
+ "ustunova-muhendislik-ve-arastirma-gelistirme-as": [
+  "savunma"
+ ],
+ "vander-kompozit-ve-deniz-araclari": [
+  "kimya"
+ ],
+ "vb-ap-bilisim": [
+  "yazilim"
+ ],
+ "vercial-oyun": [
+  "oyun",
+  "yazilim"
+ ],
+ "vimansys-arge": [
+  "makine"
+ ],
+ "volt-flow-batarya": [
+  "enerji"
+ ],
+ "vomsis-odeme-kurulusu-anonim-sirketi": [
+  "yazilim"
+ ],
+ "winter-yazilim": [
+  "yazilim"
+ ],
+ "wise-muhendislik": [
+  "otomotiv"
+ ],
+ "wiome-elektronik-150339182": [
+  "elektronik"
+ ],
+ "yakamoz-yazilim": [
+  "yazilim"
+ ],
+ "yaklasim-muhendislik-sanayi-ticaret-limited-sirketi": [
+  "otomotiv"
+ ],
+ "yalin-bilisim-yazilim-danismanlik-hizmetleri-elektronik-sanve-ticltdsti": [
+  "yazilim"
+ ],
+ "yapisoft-yazilim-as": [
+  "yazilim"
+ ],
+ "yeditek-yeni-dijital-teknolojiler-as": [
+  "ai",
+  "makine"
+ ],
+ "zamia-kompozit": [
+  "kimya"
+ ],
+ "zbk-yazilim-ve-bilgi-sistemleri-anonim-sirketi": [
+  "yazilim"
+ ],
+ "zcn-tech-yazilim-bilisim-hizmetleri-sanayi-ve-ticaret-limited-sirketi": [
+  "yazilim"
+ ],
+ "zentech-yazilim": [
+  "yazilim"
+ ]
+}

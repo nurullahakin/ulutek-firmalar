@@ -424,6 +424,12 @@ main.wrap {
     background: var(--kulucka-bg);
 }
 
+.badge.sector {
+    color: var(--text);
+    background: color-mix(in srgb, var(--muted) 14%, transparent);
+    font-weight: 500;
+}
+
 .empty {
     padding: 60px 0 120px;
     text-align: center;
@@ -768,7 +774,16 @@ dialog[open] {
         margin: 4px 0 10px;
     }
 
-    .gap-panel {
+    .gaps {
+        flex: 1 1 140px;
+    }
+
+    .gap-btn {
+        width: 100%;
+        min-width: 0;
+    }
+
+    #sectors .gap-panel {
         right: auto;
         left: 0;
     }
