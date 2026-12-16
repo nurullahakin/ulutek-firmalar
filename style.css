@@ -18,7 +18,7 @@
     --arge-bg: light-dark(#e5eefc, #2a3958);
     --kulucka: light-dark(#c25a0c, #f3b37e);
     --kulucka-bg: light-dark(#fdeedf, #4a3424);
-    --logo-bg: light-dark(#fff, #f4f5f7);
+    --logo-bg: light-dark(#fff, #4b505a);
     --shadow: 0 1px 2px light-dark(rgb(16 24 40 / .05), rgb(0 0 0 / .25)), 0 6px 20px light-dark(rgb(16 24 40 / .06), transparent);
     --radius: 14px;
 }
