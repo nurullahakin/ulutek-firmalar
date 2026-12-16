@@ -744,18 +744,50 @@ dialog[open] {
         justify-content: center;
     }
 
+    dialog {
+        max-height: calc(100dvh - 32px);
+        margin-top: 16px;
+    }
+
     #detail {
-        padding: 20px;
+        padding: 18px;
     }
 
     .d-head {
         flex-direction: column;
         align-items: flex-start;
+        gap: 12px;
         padding-right: 0;
     }
 
     .d-head .logo {
         max-width: calc(100% - 120px);
+        width: 144px;
+        height: 88px;
+        padding: 8px 12px;
+    }
+
+    .d-head .logo img {
+        max-height: 70px;
+    }
+
+    .d-head h2 {
+        margin-bottom: 6px;
+        font-size: 19px;
+    }
+
+    .facts {
+        margin-top: 16px;
+        padding-top: 12px;
+        gap: 8px;
+        font-size: 14px;
+    }
+
+    .about {
+        margin-top: 14px;
+        padding-top: 12px;
+        font-size: 14px;
+        line-height: 1.6;
     }
 }
 
