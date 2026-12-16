@@ -404,7 +404,7 @@ main.wrap {
     overflow: hidden;
     text-overflow: ellipsis;
     white-space: nowrap;
-    max-width: 100%;
+    flex-basis: 100%; /* own line, so card footers line up */
 }
 
 .badge {
