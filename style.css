@@ -731,8 +731,41 @@ dialog[open] {
         padding: 0 14px;
     }
 
+    .top {
+        padding: 20px 0 8px;
+    }
+
     .top h1 {
         font-size: 22px;
+    }
+
+    .meta {
+        font-size: 13px;
+    }
+
+    .toolbar {
+        padding: 8px 0;
+    }
+
+    .toolbar-row {
+        gap: 8px;
+    }
+
+    .search input,
+    .gap-btn {
+        height: 40px;
+    }
+
+    .seg {
+        padding: 3px;
+    }
+
+    .seg button {
+        height: 32px;
+    }
+
+    .count {
+        margin: 4px 0 10px;
     }
 
     .seg {
