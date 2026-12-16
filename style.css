@@ -4,7 +4,14 @@
     --surface: light-dark(#fff, #232731);
     --text: light-dark(#1c2433, #e6e9ef);
     --muted: light-dark(#667085, #98a1b2);
-    --line: light-dark(#e3e7ee, #343a47);
+    --line: light-dark(#e3e7ee, #3a4150);
+    /* Things floating above the page (menus, preview, dialog). Shadows barely show on a dark page,
+       so in dark they stand out by being lighter and having an edge. */
+    --raised: light-dark(#fff, #303643);
+    --raised-line: light-dark(#e3e7ee, #525b6d);
+    --raised-shadow: light-dark(rgb(16 24 40 / .16), rgb(0 0 0 / .55));
+    --hover: light-dark(#f4f6fa, #3b4250);
+    --backdrop: light-dark(rgb(15 20 30 / .5), rgb(6 8 12 / .72));
     --accent: light-dark(#2350a8, #7ea6f2);
     --accent-soft: light-dark(#e6edfa, #2c3a57);
     --arge: light-dark(#1d5fd1, #9dbdf7);
@@ -243,10 +250,10 @@ button {
     z-index: 10;
     min-width: 230px;
     padding: 6px;
-    background: var(--surface);
-    border: 1px solid var(--line);
+    background: var(--raised);
+    border: 1px solid var(--raised-line);
     border-radius: 12px;
-    box-shadow: 0 10px 30px rgb(16 24 40 / .14);
+    box-shadow: 0 10px 30px var(--raised-shadow);
 }
 
 .gap-panel label {
@@ -260,7 +267,7 @@ button {
 }
 
 .gap-panel label:hover {
-    background: var(--bg);
+    background: var(--hover);
 }
 
 .gap-panel input {
@@ -463,10 +470,10 @@ main.wrap {
     z-index: 20;
     width: 480px;
     overflow: hidden;
-    background: var(--surface);
-    border: 1px solid var(--line);
+    background: var(--raised);
+    border: 1px solid var(--raised-line);
     border-radius: 12px;
-    box-shadow: 0 16px 40px rgb(16 24 40 / .22);
+    box-shadow: 0 16px 40px var(--raised-shadow);
     animation: preview-in .15s ease-out;
 }
 
@@ -499,7 +506,7 @@ main.wrap {
 }
 
 .preview-bar a:hover {
-    background: var(--bg);
+    background: var(--hover);
     color: var(--accent);
 }
 
@@ -585,13 +592,13 @@ dialog {
     overflow: hidden;
     border: 0;
     border-radius: 18px;
-    background: var(--surface);
+    background: var(--raised);
     color: var(--text);
-    box-shadow: 0 20px 60px rgb(0 0 0 / .3);
+    box-shadow: 0 0 0 1px light-dark(transparent, var(--raised-line)), 0 20px 60px light-dark(rgb(0 0 0 / .3), rgb(0 0 0 / .6));
 }
 
 dialog::backdrop {
-    background: rgb(15 20 30 / .5);
+    background: var(--backdrop);
 }
 
 .d-tools {
@@ -616,7 +623,7 @@ dialog::backdrop {
 }
 
 .d-tools button:hover:not(:disabled) {
-    background: var(--bg);
+    background: var(--hover);
     color: var(--text);
 }
 
@@ -845,5 +852,5 @@ dialog[open] {
 }
 
 .web-search:hover {
-    background: var(--bg);
+    background: var(--hover);
 }
