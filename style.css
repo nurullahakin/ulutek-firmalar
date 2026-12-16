@@ -574,7 +574,7 @@ main.wrap {
 dialog {
     width: min(720px, calc(100% - 32px));
     max-height: calc(100dvh - 2 * max(24px, 4vh));
-    margin: auto;
+    margin: max(24px, 4vh) auto auto;
     padding: 0;
     overflow: hidden;
     border: 0;
