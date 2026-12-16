@@ -768,6 +768,11 @@ dialog[open] {
         margin: 4px 0 10px;
     }
 
+    .gap-panel {
+        right: auto;
+        left: 0;
+    }
+
     .seg {
         flex: 1;
     }
